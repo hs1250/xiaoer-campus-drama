@@ -119,6 +119,17 @@ section.blk{padding:clamp(44px,6vw,72px) 0 0}
 .money div{background:var(--cream);border-radius:16px;padding:10px;text-align:center;font-size:15px;color:var(--muted)}
 .money b{display:block;font-family:var(--h);font-weight:400;font-size:clamp(17px,4.6vw,24px);color:var(--coral);white-space:nowrap}
 
+/* 版本註記 */
+.vers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:22px}
+@media(max-width:860px){.vers{grid-template-columns:1fr}}
+.ver{padding:24px 26px;border-top:8px solid var(--k)}
+.ver .vt{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.ver h3{font-size:25px;color:var(--navy)}
+.ver p{color:var(--ink)}
+.ver .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ver .tools span{font-size:15px;background:var(--cream);border-radius:999px;padding:3px 12px;color:var(--navy)}
+.ver .pct{font-family:var(--h);color:var(--coral)}
+
 footer{margin-top:60px;padding:34px 16px 20px;text-align:center;color:var(--muted)}
 footer .row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:14px}
 .btn{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--navy);background:var(--navy);color:#fff;border-radius:999px;padding:8px 18px;font-family:var(--h);font-size:18px;text-decoration:none;min-height:46px}
@@ -189,6 +200,14 @@ footer .sign{font-family:var(--h);color:var(--navy)}
           <li style="--k:var(--sky)"><i>混</i><span><b>不蓋人聲的混音</b>人聲 -16 LUFS、配樂在 1800 Hz 讓位，再加 Sidechain 自動閃避與 6 處劇情音效。</span></li>
           <li style="--k:var(--sage)"><i>畫</i><span><b>小二畫風家族</b>封面是毛氈手作風，角色立繪是紙感童趣風。</span></li></ul>
         <div class="money"><div><b>NT$5.34</b>四人配音</div><div><b>NT$7.68</b>三首配樂</div><div><b>&lt; NT$12</b>整齣劇</div></div></div>
+    </div>
+    <div class="vers" aria-label="版本說明">
+      <div class="felt ver rv" style="--k:var(--sky)"><div class="vt"><span class="tag" style="--k:var(--sky)">第一版</span><h3>Antigravity × Neon 一手包辦</h3></div>
+        <p>第一版全部都是在 Antigravity 加上使用 Neon 模型製作完成。聲音串接的服務是 Google Gemini 3.8 Flash TTS，配樂則採用 Google Lyria 3.5 製作。</p>
+        <div class="tools"><span>Antigravity</span><span>Neon</span><span>Gemini 3.8 Flash TTS</span><span>Lyria 3.5</span></div></div>
+      <div class="felt ver rv" style="--k:var(--coral)"><div class="vt"><span class="tag" style="--k:var(--coral)">第二版</span><h3>圖片與網站美感升級</h3></div>
+        <p>第二版為了美觀，改採用 Codex 畫圖，並用 Claude Code（Opus 5.5）修改第一版的網頁；但整體 <span class="pct">90%</span> 仍是在 Antigravity 加 Neon 模型製作完成，第二版主要是在圖片及網站美感下了功夫。</p>
+        <div class="tools"><span>Codex 畫圖</span><span>Claude Code Opus 5.5</span><span>90% Antigravity × Neon</span></div></div>
     </div>
   </section>
 </main>
