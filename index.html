@@ -3,338 +3,235 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>拯救六年甲班！畢業成果發表會的電腦大危機｜小二校園有聲劇</title>
-<meta name="description" content="小二校園有聲劇 EP.01：4 位台灣口語 AI 聲線（小二哥、琪琪老師、阿翔、小晴）搭配 Lyria 3.5 三幕原創配樂，8 分 13 秒的校園數位求生廣播劇。">
-<meta property="og:title" content="拯救六年甲班！畢業成果發表會的電腦大危機｜小二校園有聲劇">
-<meta property="og:description" content="4 位台灣口語 AI 聲線 × Lyria 3.5 三幕配樂，8 分鐘校園廣播劇線上收聽。">
-<meta property="og:image" content="https://hs1250.github.io/xiaoer-campus-drama/images/cover.jpg">
+<title>小二的聲音頻道｜Xiaoer Podcast</title>
+<meta name="description" content="小二的聲音頻道：用小二本人的 AI 聲線說故事。EP.01 校園有聲劇〈拯救六年甲班〉、EP.02 內灣古道小旅行〈淅瀝淅瀝你，嘩啦嘩啦 you〉，線上收聽、互動逐字稿、幕後製作。">
+<meta property="og:title" content="小二的聲音頻道｜Xiaoer Podcast">
+<meta property="og:description" content="用小二本人的 AI 聲線說故事：校園有聲劇、古道小旅行，線上收聽。">
+<meta property="og:image" content="https://hs1250.github.io/xiaoer-campus-drama/ep2/images/cover.jpg">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#F5E8D6">
+<meta name="theme-color" content="#F5EDDF">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Huninn&family=Iansui&display=swap" rel="stylesheet">
 <style>
-/* 毛氈＋紙感的校園廣播節目：封面是毛氈海報，角色是紙感立繪，播放器固定在畫面底部 */
+/* 節目入口：沿用各集的毛氈紙感，最新一集放大、所有集數卡片可直接試聽，底部共用播放列 */
 :root{
-  --cream:#F5E8D6; --paper:#FFF9EF; --felt:#EAD9C2; --navy:#22356A; --ink:#2B2A33; --muted:#6C6573;
-  --coral:#D2554B; --mustard:#F0B93D; --sky:#6E97C7; --sage:#6E9B7E; --plum:#B8667A;
-  --stitch:rgba(34,53,106,.28); --shadow:0 18px 40px -18px rgba(34,53,106,.35);
+  --cream:#F5EDDF; --paper:#FFFAF1; --felt:#E8DCC6; --navy:#22356A; --ink:#2B2A33; --muted:#6A6470;
+  --coral:#D2554B; --mustard:#F0B93D; --sky:#4E8FB0; --sage:#6E9B7E; --forest:#234B3A; --plum:#B8667A;
+  --stitch:rgba(34,53,106,.26); --shadow:0 18px 40px -18px rgba(34,53,106,.38);
   --h:"Huninn","Iansui","PingFang TC","Noto Sans TC",sans-serif; --b:"Iansui","PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:20px}
+html{scroll-behavior:smooth}
 body{margin:0;background:var(--cream);color:var(--ink);font:20px/1.8 var(--b);-webkit-font-smoothing:antialiased;overflow-x:clip;padding-bottom:110px;
-  background-image:radial-gradient(rgba(34,53,106,.05) 1px,transparent 1.3px),radial-gradient(rgba(210,85,75,.04) 1px,transparent 1.3px);background-size:9px 9px,13px 13px;background-position:0 0,4px 6px}
+  background-image:radial-gradient(rgba(34,53,106,.05) 1px,transparent 1.3px),radial-gradient(rgba(110,155,126,.06) 1px,transparent 1.3px);background-size:9px 9px,13px 13px;background-position:0 0,4px 6px}
 h1,h2,h3{font-family:var(--h);font-weight:400;line-height:1.2;margin:0;text-wrap:balance;color:var(--navy)}
 p{margin:0;text-wrap:pretty}
+a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
-button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,16px)}
 .felt{background:var(--paper);border-radius:28px;box-shadow:var(--shadow);position:relative}
 .felt::after{content:"";position:absolute;inset:9px;border:2.5px dashed var(--stitch);border-radius:21px;pointer-events:none}
-.tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--h);font-size:17px;padding:4px 14px;border-radius:999px;background:var(--k,var(--navy));color:#fff;white-space:nowrap}
+.tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--h);font-size:16px;padding:3px 13px;border-radius:999px;background:var(--k,var(--navy));color:#fff;white-space:nowrap}
 
-/* 首頁 */
-.hero{padding:clamp(18px,3vw,36px) 0 0}
-.cover{border-radius:30px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(34,53,106,.55);border:6px solid var(--paper);outline:2.5px dashed var(--stitch);outline-offset:-14px;aspect-ratio:1672/941;background:var(--felt)}
-.cover img{display:block;width:100%;height:100%;object-fit:cover}
-.intro{margin:-64px auto 0;max-width:960px;padding:30px clamp(20px,4vw,44px) 32px;z-index:2}
-.eyebrow{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.intro h1{font-size:clamp(30px,4.6vw,50px);margin-bottom:14px}
-.intro h1 span{color:var(--coral)}
-.intro p{color:var(--muted);font-size:21px;max-width:62ch}
-.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:22px}
-.bigplay{display:inline-flex;align-items:center;gap:12px;background:var(--coral);color:#fff;border:0;border-radius:999px;padding:12px 26px 12px 14px;font-family:var(--h);font-size:22px;box-shadow:0 6px 0 #A63E36;transition:transform .12s}
-.bigplay:active{transform:translateY(4px);box-shadow:0 2px 0 #A63E36}
-.bigplay i{width:42px;height:42px;border-radius:50%;background:#fff;color:var(--coral);display:grid;place-items:center;font-style:normal;font-size:18px}
-.stats{display:flex;flex-wrap:wrap;gap:18px;color:var(--navy);font-family:var(--h)}
-.stats b{font-weight:400;font-size:26px;color:var(--coral);margin-right:4px}
+/* 頻道標頭 */
+.chan{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3vw,34px);align-items:center;padding:clamp(22px,4vw,40px) clamp(20px,4vw,44px);margin-top:clamp(18px,3vw,34px)}
+@media(max-width:640px){.chan{grid-template-columns:1fr;text-align:center}.chan .host{margin:0 auto}.chan .eyebrow,.chan .facts{justify-content:center}}
+.host{width:clamp(120px,16vw,170px);aspect-ratio:1;border-radius:50%;background:var(--felt) center 14%/180% no-repeat;border:6px solid var(--navy);box-shadow:0 14px 30px -14px rgba(0,0,0,.45);position:relative;z-index:1}
+.chan .txt{position:relative;z-index:1}
+.eyebrow{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.chan h1{font-size:clamp(34px,5.4vw,58px)}
+.chan h1 span{color:var(--coral)}
+.chan p{color:var(--muted);font-size:21px;margin-top:10px;max-width:60ch}
+.facts{display:flex;flex-wrap:wrap;gap:18px;margin-top:14px;font-family:var(--h);color:var(--navy)}
+.facts b{font-weight:400;font-size:26px;color:var(--coral);margin-right:4px}
 
-/* 區塊標題 */
-section.blk{padding:clamp(44px,6vw,72px) 0 0}
+section.blk{padding:clamp(40px,6vw,66px) 0 0}
 .bh{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
 .bh h2{font-size:clamp(26px,3.4vw,36px)}
 .bh p{color:var(--muted)}
 
-/* 四幕 */
-.acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-@media(max-width:900px){.acts{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.acts{grid-template-columns:1fr}}
-.act{text-align:left;border:0;background:var(--paper);border-radius:24px;padding:20px 20px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .15s}
-.act:hover{transform:translateY(-3px)}
-.act::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:var(--k)}
-.act .n{font-family:var(--h);font-size:44px;line-height:1;color:var(--k)}
-.act h3{font-size:25px;margin:6px 0 6px}
-.act p{font-size:18px;color:var(--muted)}
-.act .t{display:inline-block;margin-top:12px;font-family:var(--h);font-size:16px;color:#fff;background:var(--k);border-radius:999px;padding:2px 12px}
-.act.on{outline:3px solid var(--k);outline-offset:3px}
+/* 最新一集 */
+.latest{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);overflow:hidden}
+@media(max-width:860px){.latest{grid-template-columns:1fr}}
+.latest .pic{background:var(--felt) center/cover no-repeat;min-height:300px;aspect-ratio:1672/941}
+.latest .body{padding:26px clamp(20px,3vw,34px) 28px;display:flex;flex-direction:column;gap:10px;position:relative;z-index:1}
+.latest h3{font-size:clamp(28px,3.4vw,38px)}
+.latest h3 span{color:var(--sky)}
+.latest .sub{font-family:var(--h);color:var(--coral);font-size:21px}
+.latest p{color:var(--muted);font-size:19px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:6px}
+.play{display:inline-flex;align-items:center;gap:10px;background:var(--k,var(--coral));color:#fff;border:0;border-radius:999px;padding:9px 20px 9px 10px;font-family:var(--h);font-size:19px;box-shadow:0 5px 0 rgba(0,0,0,.25);transition:transform .12s}
+.play:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.25)}
+.play i{width:34px;height:34px;border-radius:50%;background:#fff;color:var(--k,var(--coral));display:grid;place-items:center;font-style:normal;font-size:15px}
+.go{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--navy);color:var(--navy);border-radius:999px;padding:7px 18px;font-family:var(--h);font-size:18px;text-decoration:none;min-height:44px;background:var(--paper)}
+.go:hover{background:var(--navy);color:#fff}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:16px;color:var(--muted);font-variant-numeric:tabular-nums}
 
-/* 演出陣容 */
-.cast{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-@media(max-width:900px){.cast{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.member{border:0;padding:0;text-align:left;background:var(--paper);border-radius:26px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;transition:transform .15s}
-.member:hover{transform:translateY(-4px) rotate(-.4deg)}
-.member .pic{aspect-ratio:3/3.4;background:var(--felt) center 18%/cover no-repeat;border-bottom:4px solid var(--k);position:relative}
-.member .pic .tag{position:absolute;left:12px;bottom:-14px;background:var(--k)}
-.member .txt{padding:24px 18px 18px}
-.member h3{font-size:27px}
-.member .v{font-size:15px;color:var(--k);font-weight:700;margin:2px 0 6px}
-.member p{font-size:18px;color:var(--muted)}
-.member.on{outline:3px solid var(--k);outline-offset:3px}
-.member .filt{margin-top:10px;font-size:15px;color:var(--navy);opacity:.75}
+/* 所有集數 */
+.eps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media(max-width:760px){.eps{grid-template-columns:1fr}}
+.ep{overflow:hidden;display:flex;flex-direction:column;transition:transform .15s}
+.ep:hover{transform:translateY(-4px)}
+.ep .pic{aspect-ratio:1672/941;background:var(--felt) center/cover no-repeat;border-bottom:6px solid var(--k);position:relative;display:block}
+.ep .pic .no{position:absolute;left:14px;top:14px;font-family:var(--h);font-size:30px;line-height:1;color:#fff;background:var(--k);border-radius:16px;padding:8px 14px;box-shadow:0 6px 14px -6px rgba(0,0,0,.5)}
+.ep .body{padding:18px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1;position:relative;z-index:1}
+.ep h3{font-size:26px}
+.ep p{color:var(--muted);font-size:18px}
+.ep .row{margin-top:auto;padding-top:6px}
+.ep.on{outline:3px solid var(--k);outline-offset:4px}
 
-/* 劇本 */
-.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.chip{border:2px solid var(--navy);background:var(--paper);color:var(--navy);border-radius:999px;padding:5px 14px;font-size:16px;font-family:var(--h);min-height:40px}
-.chip[aria-pressed="true"]{background:var(--navy);color:#fff}
-.script{padding:clamp(18px,3vw,34px)}
-.lines{display:flex;flex-direction:column;gap:14px;position:relative;z-index:1}
-.line{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:start;text-align:left;border:0;background:transparent;padding:0;transition:opacity .2s}
-.line.r{grid-template-columns:minmax(0,1fr) 56px}
-.line.r .av{order:2}
-.av{width:56px;height:56px;border-radius:50%;background:var(--felt) center 14%/190% no-repeat;border:3px solid var(--k);box-shadow:0 4px 10px -4px rgba(0,0,0,.3)}
-.bub{background:#fff;border-radius:20px;padding:12px 16px 14px;border:2px solid transparent;box-shadow:0 6px 16px -10px rgba(34,53,106,.4);position:relative}
-.line:not(.r) .bub{border-top-left-radius:6px}
-.line.r .bub{border-top-right-radius:6px;background:#FFFDF8}
-.bub .who{display:flex;align-items:center;gap:8px;font-family:var(--h);font-size:18px;color:var(--k);margin-bottom:4px}
-.bub .who small{margin-left:auto;color:var(--muted);font-family:var(--b);font-variant-numeric:tabular-nums}
-.bub p{font-size:20px;line-height:1.8}
-.line:hover .bub{border-color:var(--mustard)}
-.line.on .bub{border-color:var(--k);background:#FFF4E0;box-shadow:0 10px 24px -12px var(--k)}
-.line.on .av{transform:scale(1.08)}
-.line.dim{opacity:.28}
-.actmark{align-self:center;font-family:var(--h);font-size:17px;color:#fff;background:var(--k);border-radius:999px;padding:3px 16px;margin:10px 0 2px}
-
-/* 幕後 */
-.bts{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px;align-items:stretch}
-@media(max-width:860px){.bts{grid-template-columns:1fr}}
-.bts .img{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:6px solid var(--paper)}
-.bts .img img{display:block;width:100%;height:100%;object-fit:cover}
-.notes{padding:26px 28px}
-.notes ul{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:12px}
-.notes li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px;align-items:start;font-size:18px;color:var(--muted)}
-.notes li i{width:42px;height:42px;border-radius:14px;background:var(--k);display:grid;place-items:center;font-style:normal;color:#fff;font-family:var(--h);font-size:18px}
-.notes li b{display:block;color:var(--navy);font-family:var(--h);font-weight:400;font-size:20px}
-.money{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
-.money div{background:var(--cream);border-radius:16px;padding:10px;text-align:center;font-size:15px;color:var(--muted)}
-.money b{display:block;font-family:var(--h);font-weight:400;font-size:clamp(17px,4.6vw,24px);color:var(--coral);white-space:nowrap}
-
-/* 版本註記 */
-.vers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:22px}
-@media(max-width:860px){.vers{grid-template-columns:1fr}}
-.ver{padding:24px 26px;border-top:8px solid var(--k)}
-.ver .vt{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
-.ver h3{font-size:25px;color:var(--navy)}
-.ver p{color:var(--ink)}
-.ver .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.ver .tools span{font-size:15px;background:var(--cream);border-radius:999px;padding:3px 12px;color:var(--navy)}
-.ver .pct{font-family:var(--h);color:var(--coral)}
+/* 節目特色 */
+.feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.feat{grid-template-columns:1fr}}
+.ft{padding:22px 20px 22px;border-top:8px solid var(--k)}
+.ft i{width:46px;height:46px;border-radius:16px;background:var(--k);display:grid;place-items:center;font-style:normal;color:#fff;font-family:var(--h);font-size:20px;margin-bottom:10px;position:relative;z-index:1}
+.ft h3{font-size:22px;margin-bottom:6px}
+.ft p{font-size:17px;color:var(--muted);position:relative;z-index:1}
 
 footer{margin-top:60px;padding:34px 16px 20px;text-align:center;color:var(--muted)}
-footer .row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:14px}
+footer .row{justify-content:center;margin-bottom:14px}
 .btn{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--navy);background:var(--navy);color:#fff;border-radius:999px;padding:8px 18px;font-family:var(--h);font-size:18px;text-decoration:none;min-height:46px}
-.btn.ghost{background:transparent;color:var(--navy)}
 footer .sign{font-family:var(--h);color:var(--navy)}
 
 /* 底部播放列 */
-.dock{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);width:min(1080px,calc(100% - 20px));z-index:20;background:rgba(34,53,106,.97);color:#fff;border-radius:24px;padding:10px 14px 12px;box-shadow:0 20px 40px -12px rgba(0,0,0,.45);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center}
-.dock{transition:transform .4s cubic-bezier(.2,.8,.3,1),opacity .3s}.dock.hide{transform:translate(-50%,150%);opacity:0;pointer-events:none}
+.dock{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);width:min(1080px,calc(100% - 20px));z-index:20;background:rgba(34,53,106,.97);color:#fff;border-radius:24px;padding:10px 14px 12px;box-shadow:0 20px 40px -12px rgba(0,0,0,.45);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;transition:transform .4s cubic-bezier(.2,.8,.3,1),opacity .3s}
+.dock.hide{transform:translate(-50%,150%);opacity:0;pointer-events:none}
 .dock .pp{width:52px;height:52px;border-radius:50%;border:0;background:var(--coral);color:#fff;font-size:20px;display:grid;place-items:center;box-shadow:0 4px 0 #8E3029}
 .dock .mid{display:grid;gap:4px}
 .dock .now{display:flex;align-items:center;gap:8px;font-family:var(--h);font-size:17px;white-space:nowrap;overflow:hidden}
-.dock .now .av{width:28px;height:28px;border-width:2px;flex:none}
+.dock .now .mini{width:40px;height:26px;border-radius:7px;flex:none;background:var(--felt) center/cover no-repeat;border:2px solid var(--mustard)}
 .dock .now span{overflow:hidden;text-overflow:ellipsis}
+.dock .now a{color:var(--mustard);font-size:15px;margin-left:4px;white-space:nowrap}
 .track{position:relative;height:18px;cursor:pointer}
 .track::before{content:"";position:absolute;left:0;right:0;top:7px;height:5px;border-radius:9px;background:rgba(255,255,255,.22)}
 .track .fill{position:absolute;left:0;top:7px;height:5px;border-radius:9px;background:var(--mustard);width:0}
-.track .mk{position:absolute;top:4px;width:3px;height:11px;background:var(--cream);border-radius:2px;opacity:.7}
 .track input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer;margin:0}
 .dock .tm{font-size:14px;font-variant-numeric:tabular-nums;opacity:.8;display:flex;justify-content:space-between}
 .dock .ctl{display:flex;gap:6px}
 .dock .ctl button{border:1.5px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:999px;padding:4px 10px;font-size:15px;min-height:38px;font-variant-numeric:tabular-nums}
-@media(max-width:600px){.dock{grid-template-columns:auto minmax(0,1fr);border-radius:20px}.dock .ctl{grid-column:1/-1;justify-content:center}.dock .now{font-size:16px}body{padding-bottom:150px}}
+@media(max-width:600px){.dock{grid-template-columns:auto minmax(0,1fr);border-radius:20px}.dock .ctl{grid-column:1/-1;justify-content:center}body{padding-bottom:150px}}
 #toast{position:fixed;left:50%;top:18px;transform:translate(-50%,-20px);opacity:0;background:var(--navy);color:#fff;border-radius:14px;padding:8px 18px;z-index:30;transition:.3s;pointer-events:none}
 #toast.show{opacity:1;transform:translate(-50%,0)}
 .rv{opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s}
 .rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.act,.member{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.ep{transition:none}}
 </style>
 </head>
 <body>
-<header class="hero wrap">
-  <div class="cover"><img src="images/cover.webp" width="1672" height="941" fetchpriority="high" alt="毛氈風海報：別讓你的 Gemini 只當一隻可愛龍！左邊是說「我只是語言模型而已」的呆萌小龍，右邊是 Antigravity 威猛覺醒龍，小二哥站在中間指向大龍"></div>
-  <div class="intro felt rv">
-    <div class="eyebrow"><span class="tag" style="--k:var(--coral)">🎙️ 小二校園有聲劇 EP.01</span><span class="tag" style="--k:var(--sage)">Lyria 3.5 三幕配樂</span><span class="tag" style="--k:var(--sky)">Gemini 3.8 Flash TTS</span></div>
-    <h1>拯救六年甲班！<br><span>畢業成果發表會的電腦大危機</span></h1>
-    <p>發表會倒數 15 分鐘，禮堂投影全黑，二十頁班級簡報還離奇變成「我只是語言模型而已」！資訊組長小二哥、溫柔的琪琪老師、人間清醒的小晴，加上 3C 災難製造機阿翔，能不能在最後關頭化險為夷？</p>
-    <div class="cta"><button class="bigplay" id="bigPlay" type="button"><i id="bigIcon">▶</i><span id="bigTxt">開始收聽</span></button>
-      <div class="stats"><span><b>8:13</b>分鐘</span><span><b>27</b>句對白</span><span><b>4</b>位 AI 聲線</span></div></div>
+<header class="wrap">
+  <div class="felt chan rv">
+    <div class="host" style="background-image:url(images/xiaoer.webp)" role="img" aria-label="主持人小二的紙感立繪"></div>
+    <div class="txt">
+      <div class="eyebrow"><span class="tag" style="--k:var(--coral)">🎙️ Xiaoer Podcast</span><span class="tag" style="--k:var(--sage)">台灣口語</span><span class="tag" style="--k:var(--sky)">AI 聲線 × 真實故事</span></div>
+      <h1>小二的<span>聲音頻道</span></h1>
+      <p>主持人是小二本人的 AI 聲線。有時候是校園裡雞飛狗跳的有聲劇，有時候是被媽媽趕出門的古道散步。每一集都附互動逐字稿和幕後製作筆記，讓你一邊聽、一邊看這集是怎麼用 AI 做出來的。</p>
+      <div class="facts" id="facts"></div>
+    </div>
   </div>
 </header>
 
 <main class="wrap">
-  <section class="blk" aria-labelledby="actsH">
-    <div class="bh rv"><h2 id="actsH">四幕劇情</h2><p>點一下直接跳到那一幕</p></div>
-    <div class="acts" id="acts"></div>
+  <section class="blk" aria-labelledby="newH">
+    <div class="bh rv"><h2 id="newH">最新一集</h2><p id="newP"></p></div>
+    <article class="felt latest rv" id="latest"></article>
   </section>
 
-  <section class="blk" aria-labelledby="castH">
-    <div class="bh rv"><h2 id="castH">演出陣容</h2><p>點角色卡，劇本只看他的台詞</p></div>
-    <div class="cast" id="cast"></div>
+  <section class="blk" aria-labelledby="epsH">
+    <div class="bh rv"><h2 id="epsH">所有集數</h2><p>按「試聽」直接在這頁播放；按「節目頁」看互動逐字稿</p></div>
+    <div class="eps" id="eps"></div>
   </section>
 
-  <section class="blk" aria-labelledby="scriptH">
-    <div class="bh rv"><h2 id="scriptH">互動劇本</h2>
-      <div class="tools"><button class="chip" id="follow" type="button" aria-pressed="true">跟著播放捲動</button><button class="chip" id="showAll" type="button" aria-pressed="true">顯示全部角色</button></div></div>
-    <div class="felt script"><div class="lines" id="lines"></div></div>
-  </section>
-
-  <section class="blk" aria-labelledby="btsH">
-    <div class="bh rv"><h2 id="btsH">幕後製作</h2><p>Gemini 3.8 TTS × Lyria 3.5 × 小二畫風家族</p></div>
-    <div class="bts">
-      <div class="img rv"><img src="images/studio.webp" width="1600" height="900" loading="lazy" alt="紙感童趣插畫：校園廣播室裡，小二哥戴耳機對麥克風說話，琪琪老師、阿翔、小晴在旁，紙剪聲波飄向三台筆電"></div>
-      <div class="felt notes rv"><h3 style="font-size:27px">這齣劇是怎麼做出來的</h3>
-        <ul>
-          <li style="--k:var(--coral)"><i>聲</i><span><b>四組台灣口語聲線</b>小二哥是本人 Voice Replication；琪琪老師、阿翔、小晴用 Voice Design 捏出來，小晴再用 ffmpeg 升 2.5 個半音。</span></li>
-          <li style="--k:var(--mustard)"><i>樂</i><span><b>三幕原創配樂</b>Lyria 3.5 生成悠閒開場、喜劇破案、溫馨結局三段純樂器音樂。</span></li>
-          <li style="--k:var(--sky)"><i>混</i><span><b>不蓋人聲的混音</b>人聲 -16 LUFS、配樂在 1800 Hz 讓位，再加 Sidechain 自動閃避與 6 處劇情音效。</span></li>
-          <li style="--k:var(--sage)"><i>畫</i><span><b>小二畫風家族</b>封面是毛氈手作風，角色立繪是紙感童趣風。</span></li></ul>
-        <div class="money"><div><b>NT$5.34</b>四人配音</div><div><b>NT$7.68</b>三首配樂</div><div><b>&lt; NT$12</b>整齣劇</div></div></div>
-    </div>
-    <div class="vers" aria-label="版本說明">
-      <div class="felt ver rv" style="--k:var(--sky)"><div class="vt"><span class="tag" style="--k:var(--sky)">第一版</span><h3>Antigravity × Neon 一手包辦</h3></div>
-        <p>第一版全部都是在 Antigravity 加上使用 Neon 模型製作完成。聲音串接的服務是 Google Gemini 3.8 Flash TTS，配樂則採用 Google Lyria 3.5 製作。</p>
-        <div class="tools"><span>Antigravity</span><span>Neon</span><span>Gemini 3.8 Flash TTS</span><span>Lyria 3.5</span></div></div>
-      <div class="felt ver rv" style="--k:var(--coral)"><div class="vt"><span class="tag" style="--k:var(--coral)">第二版</span><h3>圖片與網站美感升級</h3></div>
-        <p>第二版為了美觀，改採用 Codex 畫圖，並用 Claude Code（Opus 5.5）修改第一版的網頁；但整體 <span class="pct">90%</span> 仍是在 Antigravity 加 Neon 模型製作完成，第二版主要是在圖片及網站美感下了功夫。</p>
-        <div class="tools"><span>Codex 畫圖</span><span>Claude Code Opus 5.5</span><span>90% Antigravity × Neon</span></div></div>
+  <section class="blk" aria-labelledby="featH">
+    <div class="bh rv"><h2 id="featH">這個頻道怎麼做</h2><p>Gemini 3.8 Flash TTS × Lyria 3.5 × Claude Code</p></div>
+    <div class="feat">
+      <div class="felt ft rv" style="--k:var(--navy)"><i>聲</i><h3>本人聲線</h3><p>小二在 Google AI Studio 錄音建立 Voice Replication 聲線，每一集都由「小二」親自開口。</p></div>
+      <div class="felt ft rv" style="--k:var(--coral)"><i>音</i><h3>多音字把關</h3><p>從第二集起，生成前標好地名與多音字的讀音，生成後再讓 AI 盲聽比對，唸錯就重做。</p></div>
+      <div class="felt ft rv" style="--k:var(--sage)"><i>樂</i><h3>原創配樂</h3><p>每集用 Lyria 3.5 生成專屬純樂器配樂，人聲出現時自動退讓，不蓋過旁白。</p></div>
+      <div class="felt ft rv" style="--k:var(--mustard)"><i>省</i><h3>一集十幾塊</h3><p>配音加配樂，一集大約新台幣 12 元上下，幾個小時就能從文稿做到上架。</p></div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="row"><button class="btn" id="copyBtn" type="button">🔗 複製分享連結</button><a class="btn ghost" href="audio/campus-drama-rescue.mp3" download="小二校園有聲劇-拯救六年甲班.mp3">⬇️ 下載 MP3</a></div>
-  <div class="sign">Power by Xiaoer and AI</div>
+  <div class="row"><button class="btn" id="copyBtn" type="button">🔗 複製頻道連結</button></div>
+  <div class="sign">Created by Xiaoer with Claude</div>
 </footer>
 
-<div class="dock hide" id="dock" role="region" aria-label="有聲劇播放器">
+<div class="dock hide" id="dock" role="region" aria-label="Podcast 播放器">
   <button class="pp" id="pp" type="button" aria-label="播放">▶</button>
   <div class="mid">
-    <div class="now" id="now"><span class="av" id="nowAv" style="--k:var(--navy)"></span><span id="nowTxt">EP.01｜拯救六年甲班！電腦大危機</span></div>
-    <div class="track" id="track"><div class="fill" id="fill"></div><input id="scrub" type="range" min="0" max="493" step="0.1" value="0" aria-label="播放進度"></div>
-    <div class="tm"><span id="cur">00:00</span><span id="tot">08:13</span></div>
+    <div class="now"><span class="mini" id="nowImg"></span><span id="nowTxt">選一集開始收聽</span><a id="nowLink" href="#">節目頁 →</a></div>
+    <div class="track"><div class="fill" id="fill"></div><input id="scrub" type="range" min="0" max="100" step="0.1" value="0" aria-label="播放進度"></div>
+    <div class="tm"><span id="cur">00:00</span><span id="tot">00:00</span></div>
   </div>
   <div class="ctl"><button id="back" type="button" aria-label="倒退 15 秒">−15s</button><button id="fwd" type="button" aria-label="快轉 15 秒">+15s</button><button id="spd" type="button" aria-label="播放速度">1.0x</button></div>
 </div>
 <div id="toast" role="status"></div>
-<audio id="audio" preload="metadata" src="audio/campus-drama-rescue.mp3"></audio>
+<audio id="audio" preload="none"></audio>
 
 <script>
 {
-const CAST = {
-  "小二哥": {id:"xiaoer", k:"var(--navy)", role:"資訊組長", v:"Voice Replication｜本人聲線", d:"淡定冷面笑匠，每天拯救全校離奇電腦災難的神救援擔當。"},
-  "琪琪老師": {id:"qiqi", k:"var(--plum)", role:"六年甲班導師", v:"Voice Design｜溫柔微嗲", d:"30 歲溫柔甜美，超疼學生，但有神秘的 3C 殺手體質。"},
-  "阿翔": {id:"axiang", k:"var(--sky)", role:"小六男生", v:"Voice Design｜活潑少年", d:"自稱班上 3C 救世主，腦洞超大、常越幫越忙，但很講義氣。"},
-  "小晴": {id:"xiaoqing", k:"var(--sage)", role:"小六女生", v:"Voice Design｜+2.5 半音", d:"冷靜的學藝股長兼人間清醒吐槽王，全班雲端備份的救星。"}
-};
-const ACTS = [
-  {t:0, n:"第一幕", h:"咖啡開場", d:"星期五下午，熱美式剛泡好，救命聲就來了。", k:"var(--mustard)"},
-  {t:34.2, n:"第二幕", h:"教室破案", d:"外星駭客？千年病毒？真相就在阿翔的腳邊。", k:"var(--coral)"},
-  {t:239.4, n:"第三幕", h:"語言模型慘案", d:"簡報封面只剩一行「我只是語言模型而已」。", k:"var(--sky)"},
-  {t:329.1, n:"第四幕", h:"神救援結局", d:"雲端版本紀錄一鍵時光倒流，三分鐘搞定。", k:"var(--sage)"}
-];
-const TURNS = [
-  { t: 0.0, s: "小二哥", text: "哈囉大家好，我是小二哥，這間國小的資訊組長。很多人以為當資訊組長每天都在寫什麼高科技程式？錯！其實我每天百分之八十的時間，都在幫全校老師找不見的滑鼠游標，還有回答「為什麼按了開機鍵螢幕還是黑的」。今天星期五下午，好不容易泡好一杯熱美式，正想說可以和平下班的時候——" },
-  { t: 34.26, s: "琪琪老師", text: "小二哥～救命呀！不得了了啦！再過十五分鐘我們六年甲班的畢業成果發表會就要開始了，家長都已經坐在禮堂裡了，可是教室跟禮堂的電腦投影畫面怎麼按都黑漆漆的耶！我快哭出來了啦～" },
-  { t: 53.09, s: "小二哥", text: "琪琪老師你先深呼吸、不要緊張。每次你一說「怎麼按都黑漆漆的」，我的咖啡通常就注定要涼掉了。來，你跟我講一下，電腦前面現在有誰在顧著？" },
-  { t: 69.86, s: "阿翔", text: "報告小二哥！是我，六年甲班公認的 3C 救世主阿翔！你放心啦，剛剛電腦黑掉的時候，我已經用我多年打電動的經驗，幫琪琪老師做完「深度急救」了！" },
-  { t: 82.45, s: "小二哥", text: "等一下！你說「深度急救」這四個字的時候，我背脊整個涼起來了。小晴，你在旁邊對不對？快點老實告訴我，阿翔剛剛到底對我們學校的電腦做了什麼？" },
-  { t: 97.29, s: "小晴", text: "小二哥，我先幫你把現場還原一下喔。阿翔剛剛先是對著投影機大喊三聲「啟動」，然後拍了主機兩巴掌，說以前他阿公家的電視拍一拍就會亮。結果拍完之後，連原本亮著的小紅燈都熄掉了。" },
-  { t: 115.10, s: "阿翔", text: "喂！小晴你不要亂抹黑我好不好！那一定不是我拍壞的啦！小二哥，我跟你講喔，我覺得我們學校一定是被外星駭客入侵了！說不定這台電腦已經中了那種「千年休眠超級病毒」，才會整個睡死！" },
-  { t: 130.49, s: "琪琪老師", text: "蛤～真的假的啦？外星駭客幹嘛要入侵我們六年甲班的成果發表會呀？我們裡面只有大家做紙雕、畫海報，還有去校外教學的照片耶，駭客拿這些照片要幹嘛啦～" },
-  { t: 148.74, s: "小二哥", text: "好啦好啦，外星駭客如果連我們國小成果發表會都要偷看，那他們應該很閒。走，我們馬上進去現場看看！阿翔你先退後三步，手背在後面，不要再靠近任何會發亮的東西。" },
-  { t: 168.37, s: "阿翔", text: "好嘛好嘛，退後就退後……不過小二哥，如果你等一下真的抓到駭客，記得幫我留一個簽名喔！" },
-  { t: 176.15, s: "小二哥", text: "讓我看看喔，主機電源、HDMI 線、投影機訊號……欸？等一下。阿翔，你低頭看一下你的右腳旁邊，那個地上長長的白色條狀物是什麼？" },
-  { t: 195.36, s: "阿翔", text: "喔～那是延長線啊！怎麼了嗎？上面那個橘色開關怎麼暗暗的……欸？該不會是我剛剛拍主機的時候，腳不小心踩到，把它關掉了吧？" },
-  { t: 214.02, s: "小晴", text: "破案了！外星駭客原來就穿在阿翔的球鞋裡面！我們剛剛緊張了十分鐘，結果只是延長線開關被我們班的 3C 救世主一腳踢關！" },
-  { t: 226.80, s: "琪琪老師", text: "哎唷～阿翔你真是的啦！嚇死老師了！太好了，小二哥你快幫我們把開關打開，畫面亮起來我們就可以安心上台囉！" },
-  { t: 239.41, s: "小二哥", text: "好，延長線打開、電腦開機、投影畫面出來了！欸……等一下，琪琪老師，你們六年甲班的簡報封面，為什麼長得這麼……有哲學感啊？" },
-  { t: 258.03, s: "琪琪老師", text: "咦？怎麼會這樣呀！我們原本美美的班級大合照跟標題怎麼不見了？螢幕正中間怎麼只剩下一行超大黑字寫著「我只是語言模型而已，無法幫您整理回憶」啦？天啊，這是什麼鬼啦！" },
-  { t: 279.00, s: "小晴", text: "阿翔！你昨天晚上是不是又偷偷把我們做好的簡報，拿去丟給那個很笨的網頁版 AI 叫它幫你「一鍵美化」了？" },
-  { t: 288.97, s: "阿翔", text: "就……就我想說讓大家的簡報更帥一點嘛！我看那個網頁版 AI 免費，我就把檔案貼上去跟它說「幫我變成宇宙超強特效簡報」，結果它回我「我只是語言模型而已」，我沒看清楚就直接按全部複製貼上存檔了啦……對不起啦，我現在可以挖個地洞鑽進去嗎？" },
-  { t: 311.50, s: "琪琪老師", text: "哎唷，阿翔你也是好心啦，老師沒有怪你喔……只是現在只剩下八分鐘就要上台了，我們哪來得及把二十頁簡報全部重做呀？小二哥～這次你真的要幫幫我們了啦～" },
-  { t: 329.11, s: "小二哥", text: "哈哈，別急別急！阿翔你先別急著挖地洞，操場草皮剛修過。遇到這種慘案，正是考驗我們平時資訊課有沒有認真聽的時候！小晴，我問你，你們這份簡報是不是建在雲端硬碟上的？" },
-  { t: 350.61, s: "小晴", text: "有喔！小二哥你上課講過「重要檔案一定要放雲端，才會有版本紀錄」！我昨天下午五點定稿的時候就存在雲端硬碟裡了，而且我還偷偷留了一張我們全班畫的毛氈風大合照原圖！" },
-  { t: 367.76, s: "小二哥", text: "太神啦小晴！給你加一百個讚！來，大家看好資訊組長神救援三連招！第一招，打開雲端硬碟的「版本紀錄」，一鍵時光倒流回昨天下午五點——咻！二十頁簡報全部回來了！第二招，把小晴的毛氈大合照放回封面，再用正確的 AI 技能補一張超有溫度的標題字卡！第三招，按一下投影快捷鍵，把螢幕切換成同步顯示——搞定！現在還剩三分鐘！" },
-  { t: 404.76, s: "阿翔", text: "哇賽！小二哥你也太帥了吧！剛剛那個一鍵時光倒流簡直跟魔法一樣！以後我不要再自稱 3C 救世主了，我改當小二哥的頭號小徒弟！" },
-  { t: 417.33, s: "琪琪老師", text: "太棒了啦！小二哥真的太感謝你了～沒有你我們今天真的要演默劇了耶！來，小晴、阿翔，我們準備排隊上台囉，今天一定要把這六年的美好回憶漂漂亮亮分享給爸爸媽媽看喔！" },
-  { t: 435.05, s: "小晴", text: "上台之前，我先幫全班總結今天學到的「校園數位求生三大口訣」：第一，螢幕黑掉先看延長線；第二，重要檔案一定要存雲端；第三——成果發表會前一天，絕對要把阿翔跟鍵盤隔離至少五公尺！" },
-  { t: 454.45, s: "阿翔", text: "喂！小晴！怎麼連第三條都是針對我啦！琪琪老師你看她啦！" },
-  { t: 460.90, s: "小二哥", text: "哈哈哈，好啦，阿翔趕快去上台，不然等一下真的要被隔離囉！各位聽眾朋友，這就是我們學校資訊組每天熱鬧又搞笑的日常。只要記住先檢查電源、善用雲端備份，再加上選對好用的 AI 工具，任何數位危機都能輕鬆化解！我是小二哥，我們下一次校園大冒險再見囉，拜拜！" }
+// 新增一集：在最前面加一筆，入口頁的「最新一集」與「所有集數」會自動更新
+const EPS = [
+  {no:"EP.02", date:"2026/11/29", dur:"7:30", sec:449.5, k:"var(--forest)", page:"ep2/", audio:"ep2/audio/ep2-podcast.mp3", img:"ep2/images/cover-hd.jpg",
+   t1:"淅瀝淅瀝你，", t2:"嘩啦嘩啦 you", sub:"被媽媽趕出門的南坪古道＋馬胎古道",
+   d:"選舉隔天，肚圍快破一百公分的小二被媽媽趕出家門。從內灣老街走到參陳山的天使翅膀，一路有水聲、風聲和鳥叫聲。",
+   tags:[["古道小旅行","var(--sage)"],["真實溪水聲","var(--sky)"],["小二獨白","var(--navy)"]]},
+  {no:"EP.01", date:"2026/11/27", dur:"8:13", sec:493.2, k:"var(--coral)", page:"ep1/", audio:"audio/campus-drama-rescue.mp3", img:"images/cover.webp",
+   t1:"拯救六年甲班！", t2:"電腦大危機", sub:"畢業成果發表會倒數 15 分鐘",
+   d:"禮堂投影全黑、簡報變成「我只是語言模型而已」。資訊組長小二哥、琪琪老師、阿翔和小晴的校園數位求生有聲劇。",
+   tags:[["校園有聲劇","var(--coral)"],["4 位 AI 聲線","var(--plum)"],["三幕配樂","var(--mustard)"]]}
 ];
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt = s => Number.isFinite(s) ? String(Math.floor(s/60)).padStart(2,"0")+":"+String(Math.floor(s%60)).padStart(2,"0") : "00:00";
-const img = n => `url(images/${CAST[n].id}.webp)`;
-const audio = $("audio");
 const toast = t => { const el=$("toast"); el.textContent=t; el.classList.add("show"); clearTimeout(el._t); el._t=setTimeout(()=>el.classList.remove("show"),1800); };
-const seek = (t, play=true) => { audio.currentTime = t; if (play) audio.play().catch(()=>toast("請再按一次播放")); };
+const tags = e => e.tags.map(([t,k])=>`<span class="tag" style="--k:${k}">${t}</span>`).join("");
+const total = EPS.reduce((a,e)=>a+e.sec,0);
 
-// 四幕
-$("acts").innerHTML = ACTS.map((a,i)=>`<button class="act rv" type="button" data-i="${i}" style="--k:${a.k}"><div class="n">${a.n}</div><h3>${a.h}</h3><p>${a.d}</p><span class="t">${fmt(a.t)} 開始</span></button>`).join("");
-const actEls=[...document.querySelectorAll(".act")];
-actEls.forEach(b=>b.onclick=()=>seek(ACTS[+b.dataset.i].t));
+$("facts").innerHTML = `<span><b>${EPS.length}</b>集</span><span><b>${Math.round(total/60)}</b>分鐘</span><span><b>${EPS[0].date}</b>最近更新</span>`;
 
-// 演出陣容（點卡片＝只看這個角色）
-let filter=null;
-$("cast").innerHTML = Object.entries(CAST).map(([n,c])=>`<button class="member rv" type="button" data-n="${n}" style="--k:${c.k}" aria-pressed="false"><div class="pic" style="background-image:${img(n)}"><span class="tag">${c.role}</span></div><div class="txt"><h3>${n}</h3><div class="v">${c.v}</div><p>${c.d}</p><div class="filt">點我只看${n}的台詞</div></div></button>`).join("");
-const memEls=[...document.querySelectorAll(".member")];
-function setFilter(n){ filter = (filter===n)?null:n; memEls.forEach(m=>{ const on=m.dataset.n===filter; m.classList.toggle("on",on); m.setAttribute("aria-pressed",on); });
-  lineEls.forEach((el,i)=>el.classList.toggle("dim", !!filter && TURNS[i].s!==filter)); $("showAll").setAttribute("aria-pressed", !filter);
-  if(filter){ toast("劇本只標亮："+filter); document.getElementById("scriptH").scrollIntoView({block:"start"}); } }
-memEls.forEach(m=>m.onclick=()=>setFilter(m.dataset.n));
-$("showAll").onclick=()=>{ if(filter) setFilter(filter); };
+// 最新一集
+const L = EPS[0];
+$("newP").textContent = `${L.no}｜${L.date} 上架`;
+$("latest").style.setProperty("--k", L.k);
+$("latest").innerHTML = `<a class="pic" href="${L.page}" style="background-image:url(${L.img})" aria-label="前往 ${L.no} 節目頁"></a>
+  <div class="body"><div class="eyebrow">${tags(L)}</div><h3>${esc(L.t1)}<span>${esc(L.t2)}</span></h3><div class="sub">${esc(L.sub)}</div><p>${esc(L.d)}</p>
+  <div class="meta"><span>${L.no}</span><span>${L.date}</span><span>${L.dur} 分鐘</span></div>
+  <div class="row"><button class="play" type="button" data-i="0" style="--k:var(--coral)"><i>▶</i><span>立即收聽</span></button><a class="go" href="${L.page}">節目頁：互動逐字稿 →</a></div></div>`;
 
-// 劇本：對話泡泡，小二哥在左、其他人在右；每幕前加分隔標籤
-const right = n => n!=="小二哥";
-let html="", ai=0;
-TURNS.forEach((x,i)=>{ while(ai<ACTS.length && x.t>=ACTS[ai].t-0.2){ html+=`<div class="actmark" style="--k:${ACTS[ai].k}">${ACTS[ai].n}｜${ACTS[ai].h}</div>`; ai++; }
-  const c=CAST[x.s]; html+=`<button class="line${right(x.s)?" r":""}" type="button" data-i="${i}" style="--k:${c.k}"><span class="av" style="background-image:${img(x.s)}" aria-hidden="true"></span><span class="bub"><span class="who">${esc(x.s)}<small>${i+1}／${fmt(x.t)}</small></span><p>${esc(x.text)}</p></span></button>`; });
-$("lines").innerHTML=html;
-const lineEls=[...document.querySelectorAll(".line")];
-lineEls.forEach(b=>b.onclick=()=>seek(TURNS[+b.dataset.i].t));
-let follow=true; $("follow").onclick=()=>{ follow=!follow; $("follow").setAttribute("aria-pressed",follow); };
+// 所有集數
+$("eps").innerHTML = EPS.map((e,i)=>`<article class="felt ep rv" id="ep${i}" style="--k:${e.k}"><a class="pic" href="${e.page}" style="background-image:url(${e.img})" aria-label="前往 ${e.no} 節目頁"><span class="no">${e.no}</span></a>
+  <div class="body"><div class="eyebrow">${tags(e)}</div><h3>${esc(e.t1+e.t2)}</h3><p>${esc(e.d)}</p>
+  <div class="meta"><span>${e.date}</span><span>${e.dur} 分鐘</span></div>
+  <div class="row"><button class="play" type="button" data-i="${i}" style="--k:${e.k}"><i>▶</i><span>試聽</span></button><a class="go" href="${e.page}">節目頁 →</a></div></div></article>`).join("");
 
-// 播放器
-const pp=$("pp"), scrub=$("scrub"), fill=$("fill");
-const toggle=()=>{ audio.paused ? audio.play().catch(()=>toast("請再按一次播放")) : audio.pause(); };
-pp.onclick=toggle; $("bigPlay").onclick=toggle;
+// 共用播放器：同一時間只播一集
+const audio=$("audio"), dock=$("dock"), pp=$("pp"), scrub=$("scrub"), fill=$("fill");
+let curEp=-1;
+const plays=()=>[...document.querySelectorAll(".play")];
+function syncButtons(){ plays().forEach(b=>{ const on=+b.dataset.i===curEp && !audio.paused; b.querySelector("i").textContent=on?"❚❚":"▶"; });
+  pp.textContent=audio.paused?"▶":"❚❚"; pp.setAttribute("aria-label",audio.paused?"播放":"暫停");
+  document.querySelectorAll(".ep").forEach((el,i)=>el.classList.toggle("on",i===curEp)); }
+function load(i){ const e=EPS[i]; curEp=i; audio.src=e.audio; scrub.max=e.sec; $("tot").textContent=e.dur.padStart(5,"0");
+  $("nowTxt").textContent=`${e.no}｜${e.t1}${e.t2}`; $("nowImg").style.backgroundImage=`url(${e.img})`; $("nowLink").href=e.page; dock.classList.remove("hide"); }
+document.addEventListener("click",ev=>{ const b=ev.target.closest(".play"); if(!b) return; const i=+b.dataset.i;
+  if(i!==curEp) load(i); audio.paused ? audio.play().catch(()=>toast("請再按一次播放")) : audio.pause(); });
+pp.onclick=()=>{ if(curEp<0) load(0); audio.paused ? audio.play().catch(()=>toast("請再按一次播放")) : audio.pause(); };
 $("back").onclick=()=>audio.currentTime=Math.max(0,audio.currentTime-15);
-$("fwd").onclick=()=>audio.currentTime=Math.min(audio.duration||493,audio.currentTime+15);
+$("fwd").onclick=()=>audio.currentTime=Math.min(audio.duration||0,audio.currentTime+15);
 const SP=[1,1.25,1.5]; let si=0; $("spd").onclick=()=>{ si=(si+1)%SP.length; audio.playbackRate=SP[si]; $("spd").textContent=SP[si]+"x"; };
-function marks(d){ document.querySelectorAll(".track .mk").forEach(m=>m.remove()); ACTS.slice(1).forEach(a=>{ const m=document.createElement("i"); m.className="mk"; m.style.left=(a.t/d*100)+"%"; $("track").insertBefore(m,scrub); }); }
-marks(493);
-audio.addEventListener("loadedmetadata",()=>{ scrub.max=audio.duration; $("tot").textContent=fmt(audio.duration); marks(audio.duration); });
-const setIcon=p=>{ pp.textContent=p?"❚❚":"▶"; pp.setAttribute("aria-label",p?"暫停":"播放"); $("bigIcon").textContent=p?"❚❚":"▶"; $("bigTxt").textContent=p?"暫停":"繼續收聽"; };
-audio.addEventListener("play",()=>setIcon(true)); audio.addEventListener("pause",()=>setIcon(false));
-let act=-1;
-audio.addEventListener("timeupdate",()=>{ const t=audio.currentTime, d=audio.duration||493;
-  scrub.value=t; fill.style.width=(t/d*100)+"%"; $("cur").textContent=fmt(t);
-  let f=0; for(let i=0;i<TURNS.length;i++) if(t>=TURNS[i].t) f=i;
-  if(f!==act){ if(act>=0) lineEls[act].classList.remove("on"); act=f; const el=lineEls[act]; el.classList.add("on");
-    const s=TURNS[act].s; $("nowAv").style.backgroundImage=img(s); $("nowAv").style.setProperty("--k",CAST[s].k); $("nowTxt").textContent=`${s} 正在說話（第 ${act+1}／${TURNS.length} 句）`;
-    if(follow && !audio.paused){ const r=el.getBoundingClientRect(); if(r.top<80||r.bottom>innerHeight-150) el.scrollIntoView({block:"center"}); } }
-  let ci=0; ACTS.forEach((a,i)=>{ if(t>=a.t) ci=i; }); actEls.forEach((b,i)=>b.classList.toggle("on",i===ci)); });
+audio.addEventListener("play",syncButtons); audio.addEventListener("pause",syncButtons);
+audio.addEventListener("ratechange",()=>{});
+audio.addEventListener("loadedmetadata",()=>{ scrub.max=audio.duration; $("tot").textContent=fmt(audio.duration); audio.playbackRate=SP[si]; });
+audio.addEventListener("timeupdate",()=>{ const d=audio.duration||+scrub.max; scrub.value=audio.currentTime; fill.style.width=(audio.currentTime/d*100)+"%"; $("cur").textContent=fmt(audio.currentTime); });
 scrub.addEventListener("input",()=>{ audio.currentTime=+scrub.value; });
 
-$("copyBtn").onclick=async()=>{ try{ await navigator.clipboard.writeText(location.href.split("#")[0]); toast("已複製分享連結"); }catch(e){ toast("請直接複製網址列"); } };
+$("copyBtn").onclick=async()=>{ try{ await navigator.clipboard.writeText(location.href.split("#")[0]); toast("已複製頻道連結"); }catch(e){ toast("請直接複製網址列"); } };
 
-// 底部播放列：首頁標題卡還看得到、而且沒在播放時先收起來
-let introSeen=true; const dock=$("dock"), dockSync=()=>dock.classList.toggle("hide", introSeen && audio.paused);
-new IntersectionObserver(es=>{ introSeen=es[0].isIntersecting; dockSync(); },{threshold:.35}).observe(document.querySelector(".intro"));
-audio.addEventListener("play",dockSync); audio.addEventListener("pause",dockSync);
-
-// 捲動進場
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }),{threshold:.1});
 document.querySelectorAll(".rv").forEach(el=> reduce ? el.classList.add("in") : io.observe(el));

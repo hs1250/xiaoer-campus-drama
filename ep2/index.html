@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>淅瀝淅瀝你，嘩啦嘩啦 you｜小二的聲音頻道 EP.02</title>
+<meta name="description" content="小二的聲音頻道 EP.02：被媽媽趕出門的南坪古道＋馬胎古道。小二本人 AI 聲線獨白、真實溪水原聲、Lyria 3.5 三段配樂，7 分 30 秒的內灣古道小旅行。">
+<meta property="og:title" content="淅瀝淅瀝你，嘩啦嘩啦 you｜小二的聲音頻道 EP.02">
+<meta property="og:description" content="被媽媽趕出門的南坪古道＋馬胎古道：小二本人聲線 × 真實溪水聲 × Lyria 3.5 配樂，7 分半線上收聽。">
+<meta property="og:image" content="https://hs1250.github.io/xiaoer-campus-drama/ep2/images/cover.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#EEF3E6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&family=Iansui&display=swap" rel="stylesheet">
+<style>
+/* 沿用 EP.01 的毛氈紙感架構，換成森林溪谷配色：封面海報、路線章節、跟著聲音換的照片、互動逐字稿、底部播放列 */
+:root{
+  --cream:#EEF3E6; --paper:#FBFDF7; --felt:#DCE7D0; --navy:#234B3A; --ink:#26302A; --muted:#5F6B62;
+  --coral:#D9733B; --mustard:#E9B23A; --sky:#4E8FB0; --sage:#6E9B7E; --plum:#B8667A;
+  --stitch:rgba(35,75,58,.28); --shadow:0 18px 40px -18px rgba(35,75,58,.38);
+  --h:"Huninn","Iansui","PingFang TC","Noto Sans TC",sans-serif; --b:"Iansui","PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--cream);color:var(--ink);font:20px/1.8 var(--b);-webkit-font-smoothing:antialiased;overflow-x:clip;padding-bottom:110px;
+  background-image:radial-gradient(rgba(35,75,58,.05) 1px,transparent 1.3px),radial-gradient(rgba(78,143,176,.05) 1px,transparent 1.3px);background-size:9px 9px,13px 13px;background-position:0 0,4px 6px}
+h1,h2,h3{font-family:var(--h);font-weight:400;line-height:1.2;margin:0;text-wrap:balance;color:var(--navy)}
+p{margin:0;text-wrap:pretty}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,16px)}
+.felt{background:var(--paper);border-radius:28px;box-shadow:var(--shadow);position:relative}
+.felt::after{content:"";position:absolute;inset:9px;border:2.5px dashed var(--stitch);border-radius:21px;pointer-events:none}
+.tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--h);font-size:17px;padding:4px 14px;border-radius:999px;background:var(--k,var(--navy));color:#fff;white-space:nowrap}
+.topnav{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:14px;font-family:var(--h);font-size:17px}
+.topnav a{color:var(--navy);text-decoration:none;background:var(--paper);border-radius:999px;padding:6px 16px;box-shadow:0 6px 14px -10px rgba(0,0,0,.4)}
+.topnav a:hover{background:#fff}
+
+/* 首頁 */
+.hero{padding:12px 0 0}
+.cover{margin-top:12px;border-radius:30px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(35,75,58,.55);border:6px solid var(--paper);outline:2.5px dashed var(--stitch);outline-offset:-14px;aspect-ratio:1672/941;background:var(--felt)}
+.cover img{display:block;width:100%;height:100%;object-fit:cover}
+.intro{margin:-64px auto 0;max-width:960px;padding:30px clamp(20px,4vw,44px) 32px;z-index:2}
+.eyebrow{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.intro h1{font-size:clamp(30px,4.6vw,50px);margin-bottom:6px}
+.intro h1 span{color:var(--sky)}
+.intro .sub{font-family:var(--h);font-size:clamp(20px,2.4vw,26px);color:var(--coral);margin-bottom:12px}
+.intro p{color:var(--muted);font-size:21px;max-width:62ch}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:22px}
+.bigplay{display:inline-flex;align-items:center;gap:12px;background:var(--coral);color:#fff;border:0;border-radius:999px;padding:12px 26px 12px 14px;font-family:var(--h);font-size:22px;box-shadow:0 6px 0 #A9532A;transition:transform .12s}
+.bigplay:active{transform:translateY(4px);box-shadow:0 2px 0 #A9532A}
+.bigplay i{width:42px;height:42px;border-radius:50%;background:#fff;color:var(--coral);display:grid;place-items:center;font-style:normal;font-size:18px}
+.stats{display:flex;flex-wrap:wrap;gap:18px;color:var(--navy);font-family:var(--h)}
+.stats b{font-weight:400;font-size:26px;color:var(--coral);margin-right:4px}
+
+section.blk{padding:clamp(44px,6vw,72px) 0 0}
+.bh{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.bh h2{font-size:clamp(26px,3.4vw,36px)}
+.bh p{color:var(--muted)}
+
+/* 路線章節 */
+.acts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+@media(max-width:980px){.acts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.acts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.act{text-align:left;border:0;background:var(--paper);border-radius:24px;padding:0 0 18px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .15s}
+.act:hover{transform:translateY(-3px)}
+.act .ph{aspect-ratio:4/3;background:var(--felt) center/cover no-repeat;border-bottom:6px solid var(--k)}
+.act .in{padding:12px 16px 0}
+.act .n{font-family:var(--h);font-size:16px;color:var(--k)}
+.act h3{font-size:23px;margin:2px 0 4px}
+.act p{font-size:17px;color:var(--muted);line-height:1.6}
+.act .t{display:inline-block;margin:10px 16px 0;font-family:var(--h);font-size:15px;color:#fff;background:var(--k);border-radius:999px;padding:2px 12px}
+.act.on{outline:3px solid var(--k);outline-offset:3px}
+
+/* 跟著聲音走：照片舞台 */
+.stage{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px;align-items:stretch}
+@media(max-width:860px){.stage{grid-template-columns:1fr}}
+.frame{align-self:start;width:100%;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:6px solid var(--paper);background:#1d2a22;aspect-ratio:16/10;position:relative}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .7s}
+.frame img.show{opacity:1}
+.frame .cap{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(35,75,58,.88);color:#fff;border-radius:14px;padding:6px 14px;font-size:17px;font-family:var(--h);z-index:2}
+.side{padding:22px 24px;display:flex;flex-direction:column;gap:12px}
+.side h3{font-size:24px}
+.side p{font-size:18px;color:var(--muted)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin-top:4px;position:relative;z-index:1}
+.th{border:3px solid transparent;border-radius:12px;padding:0;aspect-ratio:1;background:var(--felt) center/cover no-repeat;box-shadow:0 4px 10px -6px rgba(0,0,0,.45);transition:transform .15s}
+.th:hover{transform:scale(1.06)}
+.th.on{border-color:var(--coral)}
+.th.cue{display:grid;place-items:center;background:var(--sky);color:#fff;font-size:24px}
+
+/* 逐字稿 */
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{border:2px solid var(--navy);background:var(--paper);color:var(--navy);border-radius:999px;padding:5px 14px;font-size:16px;font-family:var(--h);min-height:40px}
+.chip[aria-pressed="true"]{background:var(--navy);color:#fff}
+.script{padding:clamp(18px,3vw,34px)}
+.lines{display:flex;flex-direction:column;gap:14px;position:relative;z-index:1}
+.line{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:start;text-align:left;border:0;background:transparent;padding:0}
+.av{width:56px;height:56px;border-radius:50%;background:var(--felt) center 14%/190% no-repeat;border:3px solid var(--k);box-shadow:0 4px 10px -4px rgba(0,0,0,.3);transition:transform .2s}
+.bub{background:#fff;border-radius:20px;border-top-left-radius:6px;padding:12px 16px 14px;border:2px solid transparent;box-shadow:0 6px 16px -10px rgba(35,75,58,.4)}
+.bub .who{display:flex;align-items:center;gap:8px;font-family:var(--h);font-size:18px;color:var(--k);margin-bottom:4px}
+.bub .who small{margin-left:auto;color:var(--muted);font-family:var(--b);font-variant-numeric:tabular-nums}
+.bub p{font-size:20px;line-height:1.9}
+.line:hover .bub{border-color:var(--mustard)}
+.line.on .bub{border-color:var(--k);background:#FFF6E6;box-shadow:0 10px 24px -12px var(--k)}
+.line.on .av{transform:scale(1.08)}
+.cueline{align-self:center;display:inline-flex;align-items:center;gap:8px;border:0;font-family:var(--h);font-size:17px;color:#fff;background:var(--sky);border-radius:999px;padding:6px 18px;box-shadow:0 4px 0 #376B85}
+.cueline.on{background:var(--navy);box-shadow:0 4px 0 #142C22}
+.actmark{align-self:center;font-family:var(--h);font-size:17px;color:#fff;background:var(--k);border-radius:999px;padding:3px 16px;margin:10px 0 2px}
+ruby{ruby-position:over}
+rt{font-size:11px;color:var(--coral);font-family:var(--b);letter-spacing:.5px}
+.ruby-off rt{display:none}
+
+/* 幕後 */
+.bts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;align-items:stretch}
+@media(max-width:860px){.bts{grid-template-columns:1fr}}
+.bts .img{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:6px solid var(--paper)}
+.bts .img img{display:block;width:100%;height:100%;object-fit:cover}
+.notes{padding:26px 28px}
+.notes ul{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:12px}
+.notes li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px;align-items:start;font-size:18px;color:var(--muted)}
+.notes li i{width:42px;height:42px;border-radius:14px;background:var(--k);display:grid;place-items:center;font-style:normal;color:#fff;font-family:var(--h);font-size:18px}
+.notes li b{display:block;color:var(--navy);font-family:var(--h);font-weight:400;font-size:20px}
+.money{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.money div{background:var(--cream);border-radius:16px;padding:10px;text-align:center;font-size:15px;color:var(--muted)}
+.money b{display:block;font-family:var(--h);font-weight:400;font-size:clamp(17px,4.6vw,24px);color:var(--coral);white-space:nowrap}
+.polys{margin-top:22px;padding:24px 26px;border-top:8px solid var(--coral)}
+.polys h3{font-size:25px;margin-bottom:8px}
+.polys .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}
+@media(max-width:760px){.polys .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.polys .w{background:var(--cream);border-radius:18px;padding:12px 14px;text-align:center}
+.polys .w b{display:block;font-family:var(--h);font-weight:400;font-size:30px;color:var(--navy)}
+.polys .w span{display:block;font-size:16px;color:var(--coral)}
+.polys .w small{display:block;font-size:14px;color:var(--muted);line-height:1.5;margin-top:4px}
+
+footer{margin-top:60px;padding:34px 16px 20px;text-align:center;color:var(--muted)}
+footer .row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--navy);background:var(--navy);color:#fff;border-radius:999px;padding:8px 18px;font-family:var(--h);font-size:18px;text-decoration:none;min-height:46px}
+.btn.ghost{background:transparent;color:var(--navy)}
+footer .sign{font-family:var(--h);color:var(--navy)}
+
+/* 底部播放列 */
+.dock{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);width:min(1080px,calc(100% - 20px));z-index:20;background:rgba(35,75,58,.97);color:#fff;border-radius:24px;padding:10px 14px 12px;box-shadow:0 20px 40px -12px rgba(0,0,0,.45);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;transition:transform .4s cubic-bezier(.2,.8,.3,1),opacity .3s}
+.dock.hide{transform:translate(-50%,150%);opacity:0;pointer-events:none}
+.dock .pp{width:52px;height:52px;border-radius:50%;border:0;background:var(--coral);color:#fff;font-size:20px;display:grid;place-items:center;box-shadow:0 4px 0 #8E4220}
+.dock .mid{display:grid;gap:4px}
+.dock .now{display:flex;align-items:center;gap:8px;font-family:var(--h);font-size:17px;white-space:nowrap;overflow:hidden}
+.dock .now .mini{width:34px;height:28px;border-radius:8px;flex:none;background:var(--felt) center/cover no-repeat;border:2px solid var(--mustard)}
+.dock .now span{overflow:hidden;text-overflow:ellipsis}
+.track{position:relative;height:18px;cursor:pointer}
+.track::before{content:"";position:absolute;left:0;right:0;top:7px;height:5px;border-radius:9px;background:rgba(255,255,255,.22)}
+.track .fill{position:absolute;left:0;top:7px;height:5px;border-radius:9px;background:var(--mustard);width:0}
+.track .mk{position:absolute;top:4px;width:3px;height:11px;background:var(--cream);border-radius:2px;opacity:.7}
+.track .wv{position:absolute;top:3px;height:13px;border-radius:4px;background:rgba(78,143,176,.75)}
+.track input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer;margin:0}
+.dock .tm{font-size:14px;font-variant-numeric:tabular-nums;opacity:.8;display:flex;justify-content:space-between}
+.dock .ctl{display:flex;gap:6px}
+.dock .ctl button{border:1.5px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:999px;padding:4px 10px;font-size:15px;min-height:38px;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.dock{grid-template-columns:auto minmax(0,1fr);border-radius:20px}.dock .ctl{grid-column:1/-1;justify-content:center}.dock .now{font-size:16px}body{padding-bottom:150px}}
+#toast{position:fixed;left:50%;top:18px;transform:translate(-50%,-20px);opacity:0;background:var(--navy);color:#fff;border-radius:14px;padding:8px 18px;z-index:30;transition:.3s;pointer-events:none}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.act,.th,.frame img{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero wrap">
+  <nav class="topnav" aria-label="節目導覽"><a href="../">← 小二的聲音頻道</a><a href="../ep1/">EP.01 校園有聲劇 →</a></nav>
+  <div class="cover"><img src="images/cover-hd.jpg" width="1672" height="941" fetchpriority="high" alt="紙感童趣海報：戴眼鏡、穿黃色上衣的小二背著背包走在溪邊石階步道上，旁邊是大樹、蕨類、吊橋與溪流，左側寫著「淅瀝淅瀝你 嘩啦嘩啦 you」"></div>
+  <div class="intro felt rv">
+    <div class="eyebrow"><span class="tag" style="--k:var(--coral)">🎧 小二的聲音頻道 EP.02</span><span class="tag" style="--k:var(--sky)">真實溪水原聲</span><span class="tag" style="--k:var(--sage)">Lyria 3.5 三段配樂</span><span class="tag" style="--k:var(--navy)">Gemini 3.8 Flash TTS</span></div>
+    <h1>淅瀝淅瀝你，<span>嘩啦嘩啦 you</span></h1>
+    <div class="sub">被媽媽趕出門的南坪古道＋馬胎古道</div>
+    <p>選舉隔天，肚圍快破一百公分的小二被媽媽趕出家門。從內灣老街出發，經過槑齋、百年茄苳、單索吊橋，一路走到參陳山的天使翅膀，再沿著陡降階梯回家。戴上耳機，和小二一起聽聽古道上的水聲、風聲和鳥叫聲。</p>
+    <div class="cta"><button class="bigplay" id="bigPlay" type="button"><i id="bigIcon">▶</i><span id="bigTxt">開始收聽</span></button>
+      <div class="stats"><span><b>7:30</b>分鐘</span><span><b>16</b>段旁白</span><span><b>21</b>秒真實溪水聲</span></div></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="blk" aria-labelledby="actsH">
+    <div class="bh rv"><h2 id="actsH">五段路線</h2><p>點一下直接跳到那一段路</p></div>
+    <div class="acts" id="acts"></div>
+  </section>
+
+  <section class="blk" aria-labelledby="stageH">
+    <div class="bh rv"><h2 id="stageH">跟著聲音走</h2><p>播放時照片會跟著旁白換；點縮圖跳到那一刻</p></div>
+    <div class="stage">
+      <div class="frame rv" id="frame"><div class="cap" id="cap">按下播放，照片會跟著小二一起走</div></div>
+      <div class="felt side rv"><h3 id="sideH">2026/11/29（日）新竹內灣</h3>
+        <p>約下午 2 點出門、3 點多抵達參陳山，再沿馬胎古道一路陡降回到平地。藍色縮圖 🎧 是石橋邊錄下的真實溪水聲。</p>
+        <div class="thumbs" id="thumbs"></div></div>
+    </div>
+  </section>
+
+  <section class="blk" aria-labelledby="scriptH">
+    <div class="bh rv"><h2 id="scriptH">互動逐字稿</h2>
+      <div class="tools"><button class="chip" id="follow" type="button" aria-pressed="true">跟著播放捲動</button><button class="chip" id="ruby" type="button" aria-pressed="true">顯示多音字注音</button></div></div>
+    <div class="felt script"><div class="lines" id="lines"></div></div>
+  </section>
+
+  <section class="blk" aria-labelledby="btsH">
+    <div class="bh rv"><h2 id="btsH">幕後製作</h2><p>Gemini 3.8 TTS × 多音字把關 × Lyria 3.5 × 真實溪水聲</p></div>
+    <div class="bts">
+      <div class="img rv"><img src="images/studio.jpg" width="1400" height="788" loading="lazy" alt="紙感童趣插畫：小二在溪谷大樹下的石階步道上行走，遠處有吊橋與層層山巒，音符和鳥兒在空中飄"></div>
+      <div class="felt notes rv"><h3 style="font-size:27px">這一集是怎麼做出來的</h3>
+        <ul>
+          <li style="--k:var(--navy)"><i>聲</i><span><b>小二本人聲線獨白</b>Notion 遊記改寫成台灣口語廣播稿，用小二的 Voice Replication 聲線分 16 段生成，每段有自己的語氣指令。</span></li>
+          <li style="--k:var(--coral)"><i>音</i><span><b>多音字兩道關卡</b>生成前用字典＋Gemini 標出多音字與地名讀音，生成後再讓 Gemini 盲聽 152 個詞，逐一比對有沒有唸錯。</span></li>
+          <li style="--k:var(--sky)"><i>水</i><span><b>真實溪水原聲</b>取自石橋邊錄的 67 秒影片。Gemini 先聽過整段，挑出沒有人聲和腳步聲的兩小段。</span></li>
+          <li style="--k:var(--sage)"><i>樂</i><span><b>三段原創配樂</b>Lyria 3.5 生成「出門」「森林步道」「回家」三首純樂器音樂；人聲 −16 LUFS，配樂在人聲出現時自動退讓。</span></li></ul>
+        <div class="money"><div><b>約 NT$3</b>小二配音</div><div><b>NT$7.68</b>三首配樂</div><div><b>約 NT$12</b>整集</div></div></div>
+    </div>
+    <div class="felt polys rv"><h3>這幾個字，AI 最容易唸錯</h3>
+      <p style="color:var(--muted)">不處理的話，Gemini TTS 會把「茄苳」唸成茄子的 ㄑㄧㄝˊ。這一集送進 TTS 前，先把它們換成同音的安全字，逐字稿保留原字。</p>
+      <div class="grid">
+        <div class="w"><b>茄苳</b><span>ㄐㄧㄚ ㄉㄨㄥ</span><small>送進 TTS：加冬</small></div>
+        <div class="w"><b>槑齋</b><span>ㄇㄟˊ ㄓㄞ</span><small>送進 TTS：梅齋</small></div>
+        <div class="w"><b>參陳山</b><span>ㄙㄢ ㄔㄣˊ ㄕㄢ</span><small>送進 TTS：三陳山</small></div>
+        <div class="w"><b>九重葛</b><span>ㄐㄧㄡˇ ㄔㄨㄥˊ ㄍㄜˊ</span><small>送進 TTS：九蟲格</small></div>
+      </div></div>
+  </section>
+</main>
+
+<footer>
+  <div class="row"><button class="btn" id="copyBtn" type="button">🔗 複製分享連結</button><a class="btn ghost" href="audio/ep2-podcast.mp3" download="小二的聲音頻道-EP02-淅瀝淅瀝你嘩啦嘩啦you.mp3">⬇️ 下載 MP3</a><a class="btn ghost" href="../">🎙️ 所有集數</a></div>
+  <div class="sign">Created by Xiaoer with Claude</div>
+</footer>
+
+<div class="dock hide" id="dock" role="region" aria-label="Podcast 播放器">
+  <button class="pp" id="pp" type="button" aria-label="播放">▶</button>
+  <div class="mid">
+    <div class="now"><span class="mini" id="nowImg"></span><span id="nowTxt">EP.02｜淅瀝淅瀝你，嘩啦嘩啦 you</span></div>
+    <div class="track" id="track"><div class="fill" id="fill"></div><input id="scrub" type="range" min="0" max="449.5" step="0.1" value="0" aria-label="播放進度"></div>
+    <div class="tm"><span id="cur">00:00</span><span id="tot">07:30</span></div>
+  </div>
+  <div class="ctl"><button id="back" type="button" aria-label="倒退 15 秒">−15s</button><button id="fwd" type="button" aria-label="快轉 15 秒">+15s</button><button id="spd" type="button" aria-label="播放速度">1.0x</button></div>
+</div>
+<div id="toast" role="status"></div>
+<audio id="audio" preload="metadata" src="audio/ep2-podcast.mp3"></audio>
+
+<script>
+{
+const DUR = 449.5;
+const ACTS = [
+  {t:0,      n:"第 1 段", h:"被趕出門", d:"選舉隔天，肚圍逼近一百公分，媽媽下令出門。", k:"var(--mustard)", img:"poster45"},
+  {t:84.18,  n:"第 2 段", h:"南坪古道", d:"槑齋、蕨類、姑婆芋，還有超 Hi-Fi 的水聲。", k:"var(--sage)", img:"p142247"},
+  {t:195.72, n:"第 3 段", h:"馬胎古道", d:"百年茄苳、單索吊橋，冬天的步道暗得特別快。", k:"var(--sky)", img:"p160127"},
+  {t:294.97, n:"第 4 段", h:"參陳山", d:"九重葛花棚、層層山巒，一個人也要天使打卡。", k:"var(--plum)", img:"angel"},
+  {t:321.47, n:"第 5 段", h:"陡降回家", d:"石橋邊的水聲，跟著年輕人的腳步走完最後 1.2 公里。", k:"var(--coral)", img:"p162630"}
+];
+// 照片時間表：t＝旁白講到這裡時換照片
+const PHOTOS = [
+  {t:0,      img:"studio",   cap:"小二的古道小旅行（小二畫風家族・紙感童趣）"},
+  {t:33.64,  img:"poster45", cap:"養肥就快要被殺了，不可以再吃了！"},
+  {t:84.18,  img:"p142209",  cap:"南坪古道入口前的槑齋：私人的古印度佛窟式藝文展覽館"},
+  {t:126.2,  img:"p142247",  cap:"一走進南坪古道，就是遮蔭良好的步道"},
+  {t:137.5,  img:"p142303",  cap:"兩旁綠意盎然，到處是蕨類和姑婆芋"},
+  {t:149.4,  img:"p142743",  cap:"走了幾百公尺，耳邊開始傳來水聲"},
+  {t:170.23, img:"p162037",  cap:"🎧 真實溪水原聲：溪谷大石間的流水", cue:true},
+  {t:176.83, img:"p144730",  cap:"兩旁都是姑婆芋與蕨類的石階步道"},
+  {t:195.72, img:"p144536",  cap:"串上馬胎古道沒多久，就是百年茄苳大樹"},
+  {t:206,    img:"p144555",  cap:"經過的人往往都會停下腳步欣賞"},
+  {t:214,    img:"p160353",  cap:"步道旁的老樹，枝幹上長滿了鳥巢蕨"},
+  {t:221.59, img:"p160127",  cap:"馬胎古道上最有特色的單索吊橋"},
+  {t:233,    img:"p144807",  cap:"單索吊橋，鋼索就在腳邊"},
+  {t:242,    img:"p145319",  cap:"上游的深潭和大石：造化鍾神秀，陰陽割昏曉"},
+  {t:271.98, img:"p154826",  cap:"馬胎二期古道指標，往前 1200 公尺"},
+  {t:294.97, img:"p152119",  cap:"今天的終點：參陳山民宿"},
+  {t:300.5,  img:"p151824",  cap:"民宿前盛開的九重葛花棚"},
+  {t:305,    img:"p152718",  cap:"從參陳山望出去，層層疊疊的山巒"},
+  {t:308.5,  img:"p152024",  cap:"參陳山民宿"},
+  {t:311,    img:"p151927",  cap:"有名的天使翅膀打卡牆"},
+  {t:315.5,  img:"angel",    cap:"一個人也要打卡：影像合成版的天使小二比 YA"},
+  {t:321.47, img:"p145319",  cap:"回到吊橋和茄苳樹附近的交叉點，往右下走"},
+  {t:345.32, img:"p162012",  cap:"往下走六、七百公尺，到了石橋附近"},
+  {t:357,    img:"p162012b1",cap:"石橋附近，景色特別美"},
+  {t:372.59, img:"p162037",  cap:"🎧 真實溪水原聲：石橋邊錄的 15 秒", cue:true},
+  {t:388.39, img:"p162630",  cap:"馬胎古道入口：接下來還要走 1.2 公里的馬路！"},
+  {t:420.83, img:"studio",   cap:"找一個晴天，出門聽聽大自然的淅瀝淅瀝你，嘩啦嘩啦 you"}
+];
+const CUES = [{t:170.23, e:176.23, d:"第一處：溪谷大石間的流水（6 秒）"},{t:372.59, e:387.59, d:"第二處：石橋邊的溪流（15 秒）"}];
+const SEGS = [
+  {t:3.0,    h:"開場", x:"哈囉大家好，我是小二，歡迎收聽第二集。上一集，我們在校園裡跟著資訊組長一起救電腦；這一集，我要走出辦公室，帶大家去新竹內灣走一趟古道。今天的主題有點長，叫做：淅瀝淅瀝你，嘩啦嘩啦 you，被媽媽趕出門的南坪古道，加上馬胎古道。對，你沒聽錯，我是被我媽趕出門的。"},
+  {t:33.64,  h:"序曲：養肥就快要被殺了", x:"事情是這樣的。那天是二〇二六年十一月二十九號，九合一選舉的隔天，內灣還是一樣的大晴天。這陣子我幾乎都窩在房間跟辦公室裡，身材變得非常……巨大。肚圍已經快要一百公分了。套一句《神隱少女》裡的台詞：養肥就快要被殺了，不可以再吃了！"},
+  {t:64.31,  h:"被媽媽趕出門", x:"我媽看我放假還是這麼宅，中午吃完飯，差不多兩點，就直接把我趕出家門：出去走一走、動一動啦！好啦，媽媽說的都對。我就這樣，帶著一顆不太情願的心，出門了。"},
+  {t:84.18,  h:"先看一眼槑齋", x:"我從人聲鼎沸的內灣老街出發，往南坪古道走。在南坪古道入口前面，有一棟很有特色的建築，叫做槑齋。槑，是兩個呆疊在一起，唸起來跟梅花的梅一樣；齋，就是書齋的齋。這是一座私人的、古印度佛窟風格的藝文展覽館，也是主人住的地方，聽說要事先預約才能進去參觀。光看外觀我就在想，這個主人一定很有品味……應該也很有閒錢吧。有機會，我也想預約進去看看。"},
+  {t:126.2,  h:"南坪古道", x:"一走進南坪古道，整條步道的遮蔭都很好。兩邊綠意盎然，到處都是蕨類跟姑婆芋，還有一些不太高的灌木、喬木，錯落在步道旁邊。走起來，別有一番風味。"},
+  {t:149.4,  h:"淅瀝淅瀝你，嘩啦嘩啦 you", x:"走了幾百公尺，耳朵就開始聽到一個讓人很開心的聲音：水聲。我常說，這個水聲啊，就是淅瀝淅瀝你，嘩啦嘩啦 you。臨場感十足，超級 Hi-Fi，根本就是在聽百萬等級的頂級音響！"},
+  {t:176.83, h:"謝謝媽媽", x:"走在步道上，聽著水聲、風聲，還有一路上的鳥叫聲，心情很自然地就打開了。這時候我真的很想說：媽，謝謝你把我趕出門。"},
+  {t:195.72, h:"百年茄苳", x:"大概走了一公里多，就接上了馬胎古道。接上沒多久，步道上就出現一棵很有特色的大樹：百年的茄苳樹。經過的人幾乎都會停下來欣賞，很有歷史的感覺。旁邊還有一棵老樹，枝幹上長滿了鳥巢蕨。"},
+  {t:221.59, h:"單索吊橋與望嶽", x:"再往前，就是馬胎古道上最有特色的單索吊橋。單索吊橋比其他的橋更容易維護，所以現在台灣各地跨過溪流的地方，常常都看得到它。走在上面，鋼索就在腳邊，感覺很特別。往上游看，有深潭、有大石頭，我突然想起杜甫〈望嶽〉裡的兩句詩：造化鍾神秀，陰陽割昏曉。大自然，真的是鬼斧神工。"},
+  {t:258.22, h:"冬天天暗得快", x:"不過，冬天的步道真的比夏天暗很多。還不到下午三點，步道上的光線就已經不太亮了。還好媽媽早早就把我趕出門，我得加緊腳步，趕到今天的終點：參陳山民宿。"},
+  {t:271.98, h:"馬胎二期古道", x:"在吊橋跟終點中間，有一塊馬胎二期古道的指標，往前一千兩百公尺。聽之前走過的同事杜老爺說，那一段比一般的馬胎古道刺激很多，也更有挑戰性。可是我已經很久沒運動了，這麼有挑戰的路線，就留到下一次吧！"},
+  {t:294.97, h:"參陳山與天使翅膀", x:"三點多，我終於走到參陳山民宿。民宿前面有一整棚盛開的九重葛，往外一看，是層層疊疊的山巒。這裡有一個很有名的天使翅膀打卡點。可是今天只有我一個人，沒人幫我拍……沒關係！我就靠影像合成，自己做一張雙手比耶的天使照，哈哈哈！"},
+  {t:321.47, h:"回程：陡降階梯", x:"回程走到吊橋跟茄苳樹附近的交叉點，這次我沒有走南坪古道原路回去，而是繼續往右下方，走向馬胎古道的起點。這一段馬胎古道很漂亮，是我自己很喜歡的路段，只是階梯一路陡降，非常考驗膝蓋。"},
+  {t:345.32, h:"石橋邊的水聲", x:"往下走了大概六、七百公尺，到了石橋附近，景色特別美。大石頭之間，溪水細細地流下來。我在那裡拍了大石頭跟溪流，也錄了一段一分多鐘、滿滿都是水聲的影片。來，我們一起安靜下來，聽一下。"},
+  {t:388.39, h:"尾聲：跟著青春的腳步回家", x:"終於走到馬胎古道入口的平地，這時候我的腳已經快斷了。結果，還要再走一點二公里的馬路才能回家。哎呀，心裡只覺得：哇，真的很有挑戰！還好前面有一群可愛又活潑的年輕人，我就跟在他們後面走，沾一點他們青春歡樂的氣氛，最後終於有勇氣和精神，走完這一趟古道之行。"},
+  {t:420.83, h:"結尾", x:"這就是這一集，被媽媽趕出門的古道小旅行。如果你最近也一直窩在家裡、窩在辦公室，不妨找一個晴天，出門走一走，去聽聽看大自然的淅瀝淅瀝你，嘩啦嘩啦 you。我是小二，謝謝你的收聽，我們下一集見，拜拜！"}
+];
+// 逐字稿上標注音的多音字（讀音已經過生成前檢查與生成後盲聽驗證）
+const RUBY = {"茄苳":"ㄐㄧㄚ ㄉㄨㄥ","槑齋":"ㄇㄟˊ ㄓㄞ","參陳山":"ㄙㄢ ㄔㄣˊ ㄕㄢ","九重葛":"ㄐㄧㄡˇ ㄔㄨㄥˊ ㄍㄜˊ","鍾神秀":"ㄓㄨㄥ ㄕㄣˊ ㄒㄧㄡˋ","陡降":"ㄉㄡˇ ㄐㄧㄤˋ","我得":"ㄨㄛˇ ㄉㄟˇ"};
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = s => Number.isFinite(s) ? String(Math.floor(s/60)).padStart(2,"0")+":"+String(Math.floor(s%60)).padStart(2,"0") : "00:00";
+const src = n => `images/${n}.jpg`;
+const ruby = s => { let h = esc(s); for (const [w,z] of Object.entries(RUBY)) { const sy=z.split(" "), ch=[...w];
+  h = h.split(w).join(sy.length===ch.length ? ch.map((c,i)=>`<ruby>${c}<rt>${sy[i]}</rt></ruby>`).join("") : `<ruby>${w}<rt>${z}</rt></ruby>`); } return h; };
+const audio = $("audio");
+const toast = t => { const el=$("toast"); el.textContent=t; el.classList.add("show"); clearTimeout(el._t); el._t=setTimeout(()=>el.classList.remove("show"),1800); };
+const seek = (t, play=true) => { audio.currentTime = t; if (play) audio.play().catch(()=>toast("請再按一次播放")); };
+
+// 路線章節
+$("acts").innerHTML = ACTS.map((a,i)=>`<button class="act rv" type="button" data-i="${i}" style="--k:${a.k}"><div class="ph" style="background-image:url(${src(a.img)})"></div><div class="in"><div class="n">${a.n}</div><h3>${a.h}</h3><p>${a.d}</p></div><span class="t">${fmt(a.t)} 開始</span></button>`).join("");
+const actEls=[...document.querySelectorAll(".act")];
+actEls.forEach(b=>b.onclick=()=>seek(ACTS[+b.dataset.i].t));
+
+// 照片舞台：照片疊在框裡淡入淡出；縮圖可跳轉
+const frame=$("frame");
+const imgEls = PHOTOS.map((p,i)=>{ const im=new Image(); im.src=src(p.img); im.alt=p.cap; im.loading="lazy"; im.decoding="async"; frame.insertBefore(im,$("cap")); return im; });
+imgEls[0].loading="eager"; imgEls[0].classList.add("show"); $("cap").textContent=PHOTOS[0].cap;
+$("thumbs").innerHTML = PHOTOS.map((p,i)=>p.cue
+  ? `<button class="th cue" type="button" data-i="${i}" aria-label="${esc(p.cap)}" title="${esc(p.cap)}">🎧</button>`
+  : `<button class="th" type="button" data-i="${i}" style="background-image:url(${src(p.img)})" aria-label="${esc(p.cap)}" title="${esc(p.cap)}"></button>`).join("");
+const thEls=[...document.querySelectorAll(".th")];
+thEls.forEach(b=>b.onclick=()=>seek(PHOTOS[+b.dataset.i].t+0.05));
+let shown=0;
+function showPhoto(i){ if(i===shown) return; imgEls[shown].classList.remove("show"); thEls[shown].classList.remove("on"); shown=i; imgEls[i].loading="eager"; imgEls[i].classList.add("show"); thEls[i].classList.add("on"); $("cap").textContent=PHOTOS[i].cap; $("nowImg").style.backgroundImage=`url(${src(PHOTOS[i].img)})`; }
+thEls[0].classList.add("on"); $("nowImg").style.backgroundImage=`url(${src(PHOTOS[0].img)})`;
+
+// 逐字稿：每段一個泡泡，溪水聲是藍色按鈕，章節前加分隔標籤
+const ITEMS = [...SEGS.map((s,i)=>({...s, kind:"seg", i})), ...CUES.map((c,i)=>({t:c.t, kind:"cue", d:c.d, i}))].sort((a,b)=>a.t-b.t);
+let html="", ai=0;
+ITEMS.forEach((x,j)=>{ while(ai<ACTS.length && x.t>=ACTS[ai].t-0.2){ html+=`<div class="actmark" style="--k:${ACTS[ai].k}">${ACTS[ai].n}｜${ACTS[ai].h}</div>`; ai++; }
+  const k = ACTS[Math.max(0,ai-1)].k;
+  html += x.kind==="cue"
+    ? `<button class="cueline" type="button" data-j="${j}">🎧 真實溪水原聲｜${esc(x.d)}｜${fmt(x.t)}</button>`
+    : `<button class="line" type="button" data-j="${j}" style="--k:${k}"><span class="av" style="background-image:url(../images/xiaoer.webp)" aria-hidden="true"></span><span class="bub"><span class="who">${esc(x.h)}<small>${x.i+1}／${fmt(x.t)}</small></span><p>${ruby(x.x)}</p></span></button>`; });
+$("lines").innerHTML=html;
+const itemEls=[...document.querySelectorAll(".line,.cueline")];
+itemEls.forEach(b=>b.onclick=()=>seek(ITEMS[+b.dataset.j].t));
+let follow=true; $("follow").onclick=()=>{ follow=!follow; $("follow").setAttribute("aria-pressed",follow); };
+let rb=true; $("ruby").onclick=()=>{ rb=!rb; $("ruby").setAttribute("aria-pressed",rb); $("lines").classList.toggle("ruby-off",!rb); };
+
+// 播放器
+const pp=$("pp"), scrub=$("scrub"), fill=$("fill");
+const toggle=()=>{ audio.paused ? audio.play().catch(()=>toast("請再按一次播放")) : audio.pause(); };
+pp.onclick=toggle; $("bigPlay").onclick=toggle;
+$("back").onclick=()=>audio.currentTime=Math.max(0,audio.currentTime-15);
+$("fwd").onclick=()=>audio.currentTime=Math.min(audio.duration||DUR,audio.currentTime+15);
+const SP=[1,1.25,1.5]; let si=0; $("spd").onclick=()=>{ si=(si+1)%SP.length; audio.playbackRate=SP[si]; $("spd").textContent=SP[si]+"x"; };
+function marks(d){ document.querySelectorAll(".track .mk,.track .wv").forEach(m=>m.remove());
+  ACTS.slice(1).forEach(a=>{ const m=document.createElement("i"); m.className="mk"; m.style.left=(a.t/d*100)+"%"; $("track").insertBefore(m,scrub); });
+  CUES.forEach(c=>{ const m=document.createElement("i"); m.className="wv"; m.style.left=(c.t/d*100)+"%"; m.style.width=((c.e-c.t)/d*100)+"%"; m.title="真實溪水聲"; $("track").insertBefore(m,scrub); }); }
+marks(DUR);
+audio.addEventListener("loadedmetadata",()=>{ scrub.max=audio.duration; $("tot").textContent=fmt(audio.duration); marks(audio.duration); });
+const setIcon=p=>{ pp.textContent=p?"❚❚":"▶"; pp.setAttribute("aria-label",p?"暫停":"播放"); $("bigIcon").textContent=p?"❚❚":"▶"; $("bigTxt").textContent=p?"暫停":"繼續收聽"; };
+audio.addEventListener("play",()=>setIcon(true)); audio.addEventListener("pause",()=>setIcon(false));
+let cur=-1;
+audio.addEventListener("timeupdate",()=>{ const t=audio.currentTime, d=audio.duration||DUR;
+  scrub.value=t; fill.style.width=(t/d*100)+"%"; $("cur").textContent=fmt(t);
+  let f=0; ITEMS.forEach((x,j)=>{ if(t>=x.t) f=j; });
+  if(f!==cur){ if(cur>=0) itemEls[cur].classList.remove("on"); cur=f; const el=itemEls[cur]; el.classList.add("on");
+    const x=ITEMS[cur]; $("nowTxt").textContent = x.kind==="cue" ? "🎧 真實溪水原聲，安靜聽一下" : `EP.02｜${x.h}（第 ${x.i+1}／${SEGS.length} 段）`;
+    if(follow && !audio.paused){ const r=el.getBoundingClientRect(); if(r.top<80||r.bottom>innerHeight-150) el.scrollIntoView({block:"center"}); } }
+  let p=0; PHOTOS.forEach((x,i)=>{ if(t>=x.t) p=i; }); showPhoto(p);
+  let ci=0; ACTS.forEach((a,i)=>{ if(t>=a.t) ci=i; }); actEls.forEach((b,i)=>b.classList.toggle("on",i===ci)); });
+scrub.addEventListener("input",()=>{ audio.currentTime=+scrub.value; });
+
+$("copyBtn").onclick=async()=>{ try{ await navigator.clipboard.writeText(location.href.split("#")[0]); toast("已複製分享連結"); }catch(e){ toast("請直接複製網址列"); } };
+
+// 底部播放列：首頁標題卡還看得到、而且沒在播放時先收起來
+let introSeen=true; const dock=$("dock"), dockSync=()=>dock.classList.toggle("hide", introSeen && audio.paused);
+new IntersectionObserver(es=>{ introSeen=es[0].isIntersecting; dockSync(); },{threshold:.35}).observe(document.querySelector(".intro"));
+audio.addEventListener("play",dockSync); audio.addEventListener("pause",dockSync);
+
+// 捲動進場
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }),{threshold:.1});
+document.querySelectorAll(".rv").forEach(el=> reduce ? el.classList.add("in") : io.observe(el));
+}
+</script>
+</body>
+</html>
