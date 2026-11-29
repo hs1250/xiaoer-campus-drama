@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>淅瀝淅瀝你，嘩啦嘩啦 you｜小二的聲音頻道 EP.02</title>
-<meta name="description" content="小二的聲音頻道 EP.02：被媽媽趕出門的南坪古道＋馬胎古道。小二本人 AI 聲線獨白、真實溪水原聲、Lyria 3.5 三段配樂，7 分 30 秒的內灣古道小旅行。">
+<meta name="description" content="小二的聲音頻道 EP.02：被媽媽趕出門的南坪古道＋馬胎古道。小二本人 AI 聲線獨白、真實溪水原聲、Lyria 3.5 三段配樂，7 分 30 秒的內灣古道小旅行，另有完整版影片與直式精華版。">
 <meta property="og:title" content="淅瀝淅瀝你，嘩啦嘩啦 you｜小二的聲音頻道 EP.02">
 <meta property="og:description" content="被媽媽趕出門的南坪古道＋馬胎古道：小二本人聲線 × 真實溪水聲 × Lyria 3.5 配樂，7 分半線上收聽。">
 <meta property="og:image" content="https://hs1250.github.io/xiaoer-campus-drama/ep2/images/cover.jpg">
@@ -133,6 +133,18 @@ rt{font-size:11px;color:var(--coral);font-family:var(--b);letter-spacing:.5px}
 .polys .w span{display:block;font-size:16px;color:var(--coral)}
 .polys .w small{display:block;font-size:14px;color:var(--muted);line-height:1.5;margin-top:4px}
 
+/* 看影片 */
+.vids{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:860px){.vids{grid-template-columns:1fr}}
+.vbox{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:6px solid var(--paper);background:#1d2a22}
+.vbox video{display:block;width:100%;height:auto;background:#1d2a22}
+.vbox.wide video{aspect-ratio:16/9}
+.vbox.tall{max-width:340px;margin:0 auto;width:100%}
+.vbox.tall video{aspect-ratio:9/16}
+.vmeta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;font-size:17px;color:var(--muted)}
+.vmeta b{font-family:var(--h);font-weight:400;color:var(--navy);font-size:19px}
+.vmeta a{color:var(--navy)}
+
 footer{margin-top:60px;padding:34px 16px 20px;text-align:center;color:var(--muted)}
 footer .row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:14px}
 .btn{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--navy);background:var(--navy);color:#fff;border-radius:999px;padding:8px 18px;font-family:var(--h);font-size:18px;text-decoration:none;min-height:46px}
@@ -182,6 +194,16 @@ footer .sign{font-family:var(--h);color:var(--navy)}
   <section class="blk" aria-labelledby="actsH">
     <div class="bh rv"><h2 id="actsH">五段路線</h2><p>點一下直接跳到那一段路</p></div>
     <div class="acts" id="acts"></div>
+  </section>
+
+  <section class="blk" aria-labelledby="vidH">
+    <div class="bh rv"><h2 id="vidH">看影片</h2><p>同一趟古道，配上實拍照片、溪水影片與字幕</p></div>
+    <div class="vids">
+      <div class="rv"><div class="vbox wide"><video controls playsinline preload="none" poster="video/ep2-video-poster.jpg" aria-label="EP.02 完整版影片，7 分 30 秒，含中文字幕"><source src="video/ep2-video.mp4" type="video/mp4"></video></div>
+        <div class="vmeta"><b>完整版</b><span class="tag" style="--k:var(--sky)">16:9</span><span>7:30・1080p・內嵌中文字幕</span><a href="video/ep2-video.mp4" download="小二的聲音頻道-EP02-完整版.mp4">下載</a></div></div>
+      <div class="rv"><div class="vbox tall"><video controls playsinline preload="none" poster="video/ep2-short-poster.jpg" aria-label="EP.02 直式精華版影片，72 秒，含中文字幕"><source src="video/ep2-short-9x16.mp4" type="video/mp4"></video></div>
+        <div class="vmeta" style="justify-content:center"><b>直式精華版</b><span class="tag" style="--k:var(--coral)">9:16</span><span>72 秒・Reels／Shorts</span><a href="video/ep2-short-9x16.mp4" download="小二的聲音頻道-EP02-直式精華版.mp4">下載</a></div></div>
+    </div>
   </section>
 
   <section class="blk" aria-labelledby="stageH">
@@ -375,6 +397,11 @@ $("copyBtn").onclick=async()=>{ try{ await navigator.clipboard.writeText(locatio
 let introSeen=true; const dock=$("dock"), dockSync=()=>dock.classList.toggle("hide", introSeen && audio.paused);
 new IntersectionObserver(es=>{ introSeen=es[0].isIntersecting; dockSync(); },{threshold:.35}).observe(document.querySelector(".intro"));
 audio.addEventListener("play",dockSync); audio.addEventListener("pause",dockSync);
+
+// 影片與 Podcast 互斥：播其中一個就暫停其他
+const vids=[...document.querySelectorAll(".vids video")];
+vids.forEach(v=>v.addEventListener("play",()=>{ if(!audio.paused) audio.pause(); vids.forEach(o=>{ if(o!==v) o.pause(); }); }));
+audio.addEventListener("play",()=>vids.forEach(v=>v.pause()));
 
 // 捲動進場
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
