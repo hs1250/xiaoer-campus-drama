@@ -124,6 +124,7 @@ rt{font-size:11px;color:var(--coral);font-family:var(--b);letter-spacing:.5px}
 .money{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
 .money div{background:var(--cream);border-radius:16px;padding:10px;text-align:center;font-size:15px;color:var(--muted)}
 .money b{display:block;font-family:var(--h);font-weight:400;font-size:clamp(17px,4.6vw,24px);color:var(--coral);white-space:nowrap}
+.moneynote{margin-top:12px;font-size:15px;line-height:1.7;color:var(--muted)}
 .polys{margin-top:22px;padding:24px 26px;border-top:8px solid var(--coral)}
 .polys h3{font-size:25px;margin-bottom:8px}
 .polys .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}
@@ -232,7 +233,8 @@ footer .sign{font-family:var(--h);color:var(--navy)}
           <li style="--k:var(--coral)"><i>音</i><span><b>多音字兩道關卡</b>生成前用字典＋Gemini 標出多音字與地名讀音，生成後再讓 Gemini 盲聽 152 個詞，逐一比對有沒有唸錯。</span></li>
           <li style="--k:var(--sky)"><i>水</i><span><b>真實溪水原聲</b>取自石橋邊錄的 67 秒影片。Gemini 先聽過整段，挑出沒有人聲和腳步聲的兩小段。</span></li>
           <li style="--k:var(--sage)"><i>樂</i><span><b>三段原創配樂</b>Lyria 3.5 生成「出門」「森林步道」「回家」三首純樂器音樂；人聲 −16 LUFS，配樂在人聲出現時自動退讓。</span></li></ul>
-        <div class="money"><div><b>約 NT$3</b>小二配音</div><div><b>NT$7.68</b>三首配樂</div><div><b>約 NT$12</b>整集</div></div></div>
+        <div class="money"><div><b>NT$6.91</b>小二配音</div><div><b>NT$7.78</b>三首配樂</div><div><b>NT$33.80</b>整集</div></div>
+        <p class="moneynote">Google Cloud 帳單後台的實際原價（2026/11/29），全部由 Google Developer Program 回饋金支付。整集另含多音字檢查與讀音驗證 NT$16.51、配樂試作 NT$2.59；影片在本機剪輯，不需 API 費用。</p></div>
     </div>
     <div class="felt polys rv"><h3>這幾個字，AI 最容易唸錯</h3>
       <p style="color:var(--muted)">不處理的話，Gemini TTS 會把「茄苳」唸成茄子的 ㄑㄧㄝˊ。這一集送進 TTS 前，先把它們換成同音的安全字，逐字稿保留原字。</p>
