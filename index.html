@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>小二的聲音頻道｜Xiaoer Podcast</title>
-<meta name="description" content="小二的聲音頻道：用小二本人的 AI 聲線說故事。EP.01 校園有聲劇〈拯救六年甲班〉、EP.02 內灣古道小旅行〈淅瀝淅瀝你，嘩啦嘩啦 you〉，線上收聽、互動逐字稿、幕後製作。">
+<meta name="description" content="小二的聲音頻道：用小二本人的 AI 聲線說故事。EP.01 校園有聲劇〈拯救六年甲班〉、EP.02 內灣古道小旅行〈淅瀝淅瀝你，嘩啦嘩啦 you〉、EP.03 Mac 小技巧〈我的 Mac 怎麼不出聲？〉，線上收聽、互動逐字稿、幕後製作。">
 <meta property="og:title" content="小二的聲音頻道｜Xiaoer Podcast">
 <meta property="og:description" content="用小二本人的 AI 聲線說故事：校園有聲劇、古道小旅行，線上收聽。">
-<meta property="og:image" content="https://hs1250.github.io/xiaoer-campus-drama/ep2/images/cover.jpg">
+<meta property="og:image" content="https://hs1250.github.io/xiaoer-campus-drama/ep3/images/cover.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#F5EDDF">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -176,6 +176,10 @@ footer .sign{font-family:var(--h);color:var(--navy)}
 {
 // 新增一集：在最前面加一筆，入口頁的「最新一集」與「所有集數」會自動更新
 const EPS = [
+  {no:"EP.03", date:"2026/12/02", dur:"9:49", sec:589.15, k:"var(--sky)", page:"ep3/", audio:"ep3/audio/ep3-podcast.mp3", img:"ep3/images/cover-hd.jpg",
+   t1:"我的 Mac ", t2:"怎麼不出聲？", sub:"OBS 錄到系統聲音＋遠端桌面也聽得到 Mac",
+   d:"教學影片錄成一部默片、遠端桌面連回家卻一片安靜。小二用 OBS 和一條看不見的 BlackHole 音源線，讓 Mac 重新出聲。",
+   tags:[["Mac 小技巧","var(--sky)"],["OBS＋BlackHole","var(--plum)"],["小二獨白","var(--forest)"]]},
   {no:"EP.02", date:"2026/11/29", dur:"7:30", sec:449.5, k:"var(--forest)", page:"ep2/", audio:"ep2/audio/ep2-podcast.mp3", img:"ep2/images/cover-hd.jpg",
    t1:"淅瀝淅瀝你，", t2:"嘩啦嘩啦 you", sub:"被媽媽趕出門的南坪古道＋馬胎古道",
    d:"選舉隔天，肚圍快破一百公分的小二被媽媽趕出家門。從內灣老街走到參陳山的天使翅膀，一路有水聲、風聲和鳥叫聲。",

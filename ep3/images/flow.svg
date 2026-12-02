@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Huninn,Iansui,'PingFang TC','Microsoft JhengHei',sans-serif">
+<rect width="1600" height="1000" fill="#F6EFE4"/>
+<text x="800" y="120" text-anchor="middle" font-size="64" fill="#2B3A55">遠端桌面聽得到 Mac 的聲音</text>
+<text x="800" y="185" text-anchor="middle" font-size="34" fill="#7A6E62">BlackHole 2ch＝Mac 裡一條看不見的音源線</text>
+<g font-size="40" text-anchor="middle">
+<rect x="70" y="380" width="300" height="220" rx="36" fill="#FFFDF8" stroke="#2B3A55" stroke-width="6"/><text x="220" y="470" fill="#2B3A55">Mac 播出</text><text x="220" y="530" fill="#2B3A55">聲音</text>
+<rect x="460" y="380" width="300" height="220" rx="36" fill="#2B3A55"/><text x="610" y="470" fill="#fff">BlackHole</text><text x="610" y="530" fill="#F0B93D">2ch 虛擬線</text>
+<rect x="850" y="380" width="300" height="220" rx="36" fill="#FFFDF8" stroke="#2B3A55" stroke-width="6"/><text x="1000" y="470" fill="#2B3A55">Chrome 遠端</text><text x="1000" y="530" fill="#2B3A55">桌面主機收音</text>
+<rect x="1240" y="380" width="300" height="220" rx="36" fill="#D2554B"/><text x="1390" y="470" fill="#fff">遠端電腦的</text><text x="1390" y="530" fill="#fff">喇叭／耳機</text>
+</g>
+<g stroke="#F0B93D" stroke-width="12" stroke-linecap="round" fill="none"><path d="M380 490h66M770 490h66M1160 490h66"/></g>
+<g fill="#F0B93D"><path d="M446 466l30 24-30 24zM836 466l30 24-30 24zM1226 466l30 24-30 24z"/></g>
+<g font-size="30" fill="#7A6E62" text-anchor="middle">
+<text x="415" y="700">聲音輸出選 BlackHole</text><text x="415" y="745">或「多重輸出裝置」</text>
+<text x="1000" y="700">一行設定：</text><text x="1000" y="745" font-family="Consolas,monospace" font-size="26">audio_capture_device_uid</text>
+</g>
+<text x="800" y="900" text-anchor="middle" font-size="32" fill="#2B3A55">Windows 當主機會直接傳聲音；Mac 當主機預設不傳</text>
+</svg>
